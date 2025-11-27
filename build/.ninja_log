@@ -1,0 +1,1664 @@
+# ninja log v6
+116	189	7858502990049544	project_elf_src_esp32.c	a94cda1ffec7695e
+54949	55508	7858503537815563	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/i2c_periph.c.obj	a016d47f26a0bd8c
+90	266	7858502990835905	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld.in	706da1dc3cd552b0
+89559	90194	7858503883911252	esp-idf/esp_eth/CMakeFiles/__idf_esp_eth.dir/src/phy/esp_eth_phy_dp83848.c.obj	31dbb2ab0611500
+71173	71948	7858503700059918	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509write.c.obj	551bb47f650d724f
+116	189	7858502990049544	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/project_elf_src_esp32.c	a94cda1ffec7695e
+73	253	7858502990733375	esp-idf/esp_system/ld/memory.ld	c132d3ffbb5572db
+53725	54668	7858503525571974	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/sar_periph_ctrl.c.obj	2305f20cb3f7c3dc
+8223	9254	7858503070540017	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/dh_groups.c.obj	4bfaf347c9e6d6f5
+73	253	7858502990733375	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/memory.ld	c132d3ffbb5572db
+79274	80312	7858503781065806	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/sha/parallel_engine/esp_sha256.c.obj	5b2cf13670ff5fa1
+13386	14795	7858503122990741	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/esp_wpa_main.c.obj	5475e7d1a2adfb6b
+67861	68600	7858503666925933	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_utility.c.obj	d208f6e31ab0156e
+17089	18516	7858503159217035	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/api/api_msg.c.obj	64efc17171eea603
+87356	88155	7858503861871108	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/crypto/srp6a/esp_srp_mpi.c.obj	a973d07a4b750250
+95867	97269	7858503946998785	esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_nucleus.c.obj	576fa6d71cc8bd80
+3470	4207	7858503023023214	esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/esp32/adc_cali_line_fitting.c.obj	1913011d06b0a2f7
+64725	65274	7858503635755674	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_boya.c.obj	96a253cdd7616390
+21940	23153	7858503207840571	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv6/ip6.c.obj	3423666e1a40d28b
+90	266	7858502990835905	esp-idf/esp_system/ld/sections.ld.in	706da1dc3cd552b0
+5718	6758	7858503045582754	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/port/os_xtensa.c.obj	e0b02ac09d33ccc4
+51569	52288	7858503504015327	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_event.c.obj	fd931e3f1add7f36
+317	1632	7858502991496290	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_ws.c.obj	9edf3127de5b4aac
+35967	37039	7858503347988980	esp-idf/esp_driver_spi/CMakeFiles/__idf_esp_driver_spi.dir/src/gpspi/spi_slave.c.obj	40acf62ad1b3c9b
+78197	78819	7858503770287696	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/sha256.c.obj	47dab5dc08c6236c
+25724	26676	7858503245550525	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/port/hooks/lwip_default_hooks.c.obj	1ce028f60c12efc6
+54243	54935	7858503531007644	esp-idf/esp_ringbuf/libesp_ringbuf.a	ad984480d8b18a8c
+92307	93165	7858503911402011	esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_common.c.obj	41b9fd05b71b4720
+1750	2840	7858503005818396	esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport_socks_proxy.c.obj	1990d2268378fa6b
+266	1678	7858502990988106	esp-idf/esp_https_ota/CMakeFiles/__idf_esp_https_ota.dir/src/esp_https_ota.c.obj	ae1bbe0edf87697a
+4207	4887	7858503030391399	esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/lib_printf.c.obj	8532b3aa94b351b5
+51022	51707	7858503498550323	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_modem.c.obj	daf07d2a5a4bc09e
+8616	9585	7858503074514664	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/sha384-tlsprf.c.obj	ea5f3bc37c026dcb
+301	1704	7858502991335286	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_txrx.c.obj	5c91b880329f4714
+44502	45716	7858503433391700	esp-idf/esp_driver_sdspi/libesp_driver_sdspi.a	372e12ce26b035a9
+272	1714	7858502991046043	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_main.c.obj	faea73c8ecad7353
+33143	34299	7858503319842815	esp-idf/esp_phy/libesp_phy.a	21ae9a11e6b3650b
+1791	3362	7858503006218247	esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport_ws.c.obj	fd8fe00431ab8283
+27183	28254	7858503260163096	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/polarssl/md4.c.obj	5a42fe9d442efe96
+309	1723	7858502991416573	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_uri.c.obj	c7d97d12932b5256
+8636	9550	7858503074687177	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/sha256-prf.c.obj	7f28cd352c637e2c
+3443	4611	7858503022746368	esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/esp32/adc_dma.c.obj	35f49f93bb6734e6
+80473	81133	7858503793051051	esp-idf/mbedtls/mbedtls/library/libmbedcrypto.a	5f9411bcd691a994
+56560	57154	7858503553921264	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_level/log_level.c.obj	5e9eece5fc47e3bf
+48311	48848	7858503471475301	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/sysconf.c.obj	5e15fc711c18b6a5
+4627	5626	7858503034694385	esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/wifi_init.c.obj	c6f934e98ddfce76
+16142	17088	7858503149748522	esp-idf/esp_netif/CMakeFiles/__idf_esp_netif.dir/esp_netif_handlers.c.obj	ac04f3acb9a67cff
+289	1732	7858502991244851	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_sess.c.obj	a988c91d79e0f541
+51507	51989	7858503503398219	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_usb.c.obj	2626e511357fc923
+13970	15157	7858503128074957	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/esp_wpa3.c.obj	2f66ad3f28ca96cf
+3536	4196	7858503023685796	esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/deprecated/esp32/esp_adc_cal_legacy.c.obj	12ee87d7db14d580
+95043	96192	7858503938757095	esp-idf/rt/CMakeFiles/__idf_rt.dir/FreeRTOS_POSIX_utils.c.obj	11bf64ab9d4d80ed
+46810	47700	7858503456421701	esp-idf/pthread/CMakeFiles/__idf_pthread.dir/pthread_rwlock.c.obj	c05e0428546641f4
+61288	62175	7858503601252798	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/panic.c.obj	c1b60833b401651c
+69581	70381	7858503684137274	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_ticket.c.obj	9d7c18d4448eae1c
+12876	13987	7858503117140163	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/wps/wps_dev_attr.c.obj	57460465e207854a
+85903	86656	7858503847352170	esp-idf/unity/CMakeFiles/__idf_unity.dir/unity_port_esp32.c.obj	e1e6b25309ef61ea
+27412	28600	7858503262470931	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/apps/dhcpserver/dhcpserver.c.obj	3fdaf16ff008989b
+101	1740	7858502990789337	partition_table/partition-table.bin	f33c9d4837d6709c
+50093	50937	7858503489260960	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/esp_additions/idf_additions.c.obj	24b604ee69d669b8
+16249	16925	7858503150813231	esp-idf/esp_netif/CMakeFiles/__idf_esp_netif.dir/esp_netif_objects.c.obj	589c24f5bdf100c8
+9454	10472	7858503082860706	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_common/eap_wsc_common.c.obj	e9459fc521316b20
+3001	3469	7858503018328381	esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/port/xtensa/xt_debugexception.S.obj	716d90c6c1b97277
+79177	80197	7858503780079318	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/sha/parallel_engine/esp_sha1.c.obj	143186bf1d3d70d8
+29309	31358	7858503281405458	esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/i2s_legacy.c.obj	6522ef100fe193c4
+5615	6254	7858503044475308	esp-idf/esp_coex/CMakeFiles/__idf_esp_coex.dir/src/coexist_debug_diagram.c.obj	539f89e23f737daa
+82855	83211	7858503816869272	esp-idf/mbedtls/CMakeFiles/__idf_mbedtls.dir/__/__/x509_crt_bundle.S.obj	3fc75d29adbbedf7
+61333	62121	7858503601659240	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_system.c.obj	544f924410d0db07
+3048	4121	7858503018803044	esp-idf/esp_http_server/libesp_http_server.a	1cc7cbe094a4c5dd
+48265	49069	7858503470974136	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/time.c.obj	75d5cda49db1ee5b
+101	1740	7858502990789337	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/partition_table/partition-table.bin	f33c9d4837d6709c
+53572	54472	7858503524038024	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/cache_sram_mmu.c.obj	286c956f85422119
+4048	5465	7858503028795511	esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls.c.obj	fae1d3fc51cf3140
+280	1750	7858502991136258	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_parse.c.obj	807cb647768db3fd
+326	1790	7858502991575405	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/util/ctrl_sock.c.obj	b89a7f6938fb39c3
+71806	72807	7858503706389050	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/aria.c.obj	79e12ffb3e1cb0a1
+19220	20315	7858503180518993	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/memp.c.obj	fe0855e4f0a62160
+1715	2538	7858503005471666	esp-idf/esp_http_client/CMakeFiles/__idf_esp_http_client.dir/lib/http_utils.c.obj	fe88359da26cb64c
+2899	3391	7858503017383458	esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/port/xtensa/gdbstub-entry.S.obj	1b03af537ff82b91
+49677	50355	7858503485085821	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/portable/xtensa/xtensa_overlay_os_hook.c.obj	d71e9ff2be0b2b4
+62849	63641	7858503616805739	esp-idf/heap/libheap.a	18c62d71b701237b
+49782	50817	7858503486143426	esp-idf/esp_driver_spi/libesp_driver_spi.a	89a7d1602c31f9c4
+335	2566	7858502991670689	esp-idf/esp_http_client/CMakeFiles/__idf_esp_http_client.dir/esp_http_client.c.obj	e709335cda9969cc
+5631	6292	7858503044646090	esp-idf/esp_coex/CMakeFiles/__idf_esp_coex.dir/src/coexist_debug.c.obj	86bbd631164f933c
+48913	49676	7858503477464942	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/list.c.obj	c8f0a3186f8f74bd
+73966	75079	7858503727969432	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ecp_curves.c.obj	14af220c166c7546
+1705	2640	7858503005376016	esp-idf/esp_http_client/CMakeFiles/__idf_esp_http_client.dir/lib/http_header.c.obj	8e25af0eafa108fb
+1634	2897	7858503004670854	esp-idf/esp_http_client/CMakeFiles/__idf_esp_http_client.dir/lib/http_auth.c.obj	8666d3617f85ab27
+1740	3000	7858503005721612	esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport_internal.c.obj	aaa8b5cf3b2bcf72
+56935	57699	7858503557881596	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_level/tag_log_level/cache/log_binary_heap.c.obj	72f3c3cf6a596831
+4085	4574	7858503029179147	esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls_platform_port.c.obj	f4bfbc8ef71f7560
+84352	85138	7858503831848626	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_dstr.c.obj	9f849dbfe3c78ba4
+70218	71185	7858503690498439	esp-idf/bootloader_support/libbootloader_support.a	7563587c567bc4aa
+1723	3010	7858503005553173	esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport.c.obj	85f0ce711b8683a7
+47684	48235	7858503465217901	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/poll.c.obj	8b9a9bd433384b03
+1678	3048	7858503005106940	esp-idf/esp_https_ota/libesp_https_ota.a	6612b0c4421af6bf
+94949	95798	7858503937861638	esp-idf/perfmon/CMakeFiles/__idf_perfmon.dir/xtensa_perfmon_apis.c.obj	bf817d1fd9f0521f
+1732	3121	7858503005654168	esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport_ssl.c.obj	cdf24e691595689d
+4591	5424	7858503034227857	esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/smartconfig.c.obj	238198d9781cc65f
+22497	23550	7858503213288270	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/bridgeif_fdb.c.obj	a78ba65b78c3b160
+30138	31664	7858503289698326	esp-idf/driver/CMakeFiles/__idf_driver.dir/touch_sensor/esp32/touch_sensor.c.obj	965536d81c942830
+93238	94155	7858503920691759	esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_wl.c.obj	acfca28510081231
+2611	3415	7858503014472404	esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/gdbstub_transport.c.obj	7be5578c2bb43b0d
+83801	84352	7858503826334776	esp-idf/console/CMakeFiles/__idf_console.dir/split_argv.c.obj	48006ff9fa5bec6b
+76949	77759	7858503757862494	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_mac.c.obj	c2977b227b87d145
+76869	77654	7858503757226435	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_hash.c.obj	2c241d301201b06e
+17444	18404	7858503162773709	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/api/err.c.obj	50fe55b92ea13042
+2556	3443	7858503013881880	esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/gdbstub.c.obj	54a31921ef5c69a3
+2666	3424	7858503014975886	esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/packet.c.obj	91585a8e18d6a6cd
+34501	35758	7858503333327701	esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_common.c.obj	221d7dc556164ce4
+56542	56988	7858503553732042	esp-idf/log/CMakeFiles/__idf_log.dir/src/util.c.obj	c739fa59ae679826
+65177	66117	7858503640079673	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/flash_ops.c.obj	952f739dd0bf8cc5
+5434	6812	7858503042849765	esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/esp32/esp_adapter.c.obj	4f54c4eea60a1fad
+2841	3535	7858503016732570	esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/port/xtensa/gdbstub_xtensa.c.obj	6e6b5f583aa6d5a2
+3363	4034	7858503021955087	esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_cali.c.obj	768b7c6729968cb8
+62133	63101	7858503609657945	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/task_wdt/task_wdt_impl_timergroup.c.obj	c3f98b9465dfbc43
+16273	16827	7858503151213494	esp-idf/esp_netif/CMakeFiles/__idf_esp_netif.dir/esp_netif_defaults.c.obj	e2e6b333549345e
+3392	4056	7858503022231585	esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_cali_curve_fitting.c.obj	d688f18bdd6df074
+20338	21245	7858503191700141	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv4/autoip.c.obj	15dce0c4ad92d075
+57211	57805	7858503560430609	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/cache_hal_esp32.c.obj	b8737ae5cf43c6a3
+50073	50721	7858503489043278	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/esp_additions/freertos_compatibility.c.obj	f3cf5381bd636190
+50937	51742	7858503497685868	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/periph_ctrl.c.obj	3785e2a2edfbe23a
+85292	86302	7858503841234836	esp-idf/unity/CMakeFiles/__idf_unity.dir/unity/src/unity.c.obj	8f49bb37b6ebc87f
+3149	4070	7858503019820088	esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_common.c.obj	360e26826f865a9e
+66360	67135	7858503651932790	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common_loader.c.obj	b5d5dbfbac22dc53
+65243	66008	7858503640759906	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_wrap.c.obj	d9ee61239621267a
+3416	4085	7858503022483216	esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/deprecated/esp_adc_cal_common_legacy.c.obj	97e1260040dfaeb4
+24391	25658	7858503232225275	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/magic.c.obj	de2c380421dca490
+404	527	7858599679418442	esp-idf/main/libmain.a	daf4f74c5db3442f
+5141	5839	7858503039741857	esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/wifi_default_ap.c.obj	97ecfd80f12fb41c
+55682	56541	7858503545145880	esp-idf/heap/CMakeFiles/__idf_heap.dir/heap_caps_init.c.obj	981d7c6eaa7ddab8
+4740	5754	7858503035865615	esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/wifi_default.c.obj	7318c95d511a2457
+8821	9711	7858503076533315	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/md4-internal.c.obj	1b49c2776dff22fb
+12040	12944	7858503108754424	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/utils/wpa_debug.c.obj	d70a2ac5240b13c4
+3011	4111	7858503018428765	esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_oneshot.c.obj	2658e8757a6d967b
+60834	61537	7858503596674007	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_err.c.obj	12fcd0539fe65740
+3425	4558	7858503022570830	esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_continuous.c.obj	5a996c9ad1f3379f
+88761	89401	7858503875939323	esp-idf/app_trace/CMakeFiles/__idf_app_trace.dir/port/port_uart.c.obj	4d7035e5ae601920
+19341	20536	7858503181721201	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/raw.c.obj	5e3ef180e3fc3e00
+61916	62802	7858503607496648	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/ubsan.c.obj	8880b4148d43d145
+4060	4740	7858503028926986	esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp-tls-crypto/esp_tls_crypto.c.obj	efbdfb3328dce134
+4121	5060	7858503029539158	esp-idf/esp_http_client/libesp_http_client.a	b9c4683bb4a0ce1f
+14536	16237	7858503133852479	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/crypto/crypto_mbedtls.c.obj	e617a0f727ad839e
+52160	53037	7858503510235056	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/dma/esp_dma_utils.c.obj	5546b928605b1620
+10643	11643	7858503094758385	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/eap_fast_common.c.obj	319b550340ac240c
+54172	54808	7858503530039800	esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/init.c.obj	59eb165898989a09
+5477	6690	7858503043234401	esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/smartconfig_ack.c.obj	2e5492f1dc7d3346
+9585	10749	7858503084177255	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/eap_mschapv2.c.obj	bb578fa442f068ae
+4075	5095	7858503029078596	esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls_error_capture.c.obj	e755d450d9765b51
+205	461	7858632061298177	bootloader/bootloader.map	790ccacce16e6920
+4558	5503	7858503033959855	esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/mesh_event.c.obj	94296de250dda2f0
+67098	67860	7858503659338103	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/flash_qio_mode.c.obj	adbe2509f3bdabc
+54315	54723	7858503531501731	esp-idf/soc/CMakeFiles/__idf_soc.dir/dport_access_common.c.obj	8e8db8d998e665b8
+86504	87089	7858503853362116	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/proto-c/sec0.pb-c.c.obj	f55973f533a3fff
+21559	22431	7858503203906587	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv6/ethip6.c.obj	9d2285335df17f
+5507	6538	7858503043395740	esp-idf/esp_coex/CMakeFiles/__idf_esp_coex.dir/esp32/esp_coex_adapter.c.obj	3db1ddd1816cb1a3
+8789	9726	7858503076214757	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/sha384-prf.c.obj	235141f166562238
+52632	53477	7858503514645300	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/adc_share_hw_ctrl.c.obj	659d56e905033c98
+4111	5610	7858503029460532	esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls_mbedtls.c.obj	6378f0b69f5460b3
+6837	8507	7858503056691851	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/common/sae.c.obj	640d4371c1fe0cd8
+65274	66418	7858503641067392	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/esp_flash_api.c.obj	c7b4e8cc412fa24a
+25658	26484	7858503244901665	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/utils.c.obj	7770e72e249db307
+87239	88368	7858503860719771	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/security/security1.c.obj	a092a4e4ff7de67f
+84442	85157	7858503832741948	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_end.c.obj	272b5d5ab1e6eddb
+4197	5702	7858503030302314	esp-idf/http_parser/CMakeFiles/__idf_http_parser.dir/http_parser.c.obj	6d7958e6300ca69a
+4911	5885	7858503037465571	esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/wifi_netif.c.obj	71f396e6eef59b83
+25540	26463	7858503243724598	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/pppol2tp.c.obj	365d6f1b3c2f86ef
+5071	5929	7858503039137265	esp-idf/tcp_transport/libtcp_transport.a	57fb629fd2e3c6c6
+55315	55845	7858503541468379	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/wdt_periph.c.obj	67db5c14c0753f5c
+97884	98434	7858503967170824	esp-idf/esp_eth/libesp_eth.a	ffd061d73da6e103
+5759	6837	7858503045918120	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/port/eloop.c.obj	f3f6e2543808d1fd
+56472	57168	7858503553053012	esp-idf/log/CMakeFiles/__idf_log.dir/src/os/log_lock.c.obj	d4f321ee8de56b97
+5839	6876	7858503046718440	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/ap/ap_config.c.obj	c70a4d2b84d31061
+5931	6886	7858503047639240	esp-idf/esp_gdbstub/libesp_gdbstub.a	31c82f895a0031a2
+25622	26516	7858503244544677	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/upap.c.obj	6a337451798063e6
+59868	60817	7858503587010790	esp-idf/hal/CMakeFiles/__idf_hal.dir/sdio_slave_hal.c.obj	3f9a7f3a5a86d28d
+5885	6983	7858503047178923	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/ap/ieee802_1x.c.obj	3f2ffbf92ca76d4b
+43005	44495	7858503418373031	esp-idf/esp_driver_sdio/libesp_driver_sdio.a	bffacba70dfd7dfb
+6300	7561	7858503051383060	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/ap/wpa_auth_ie.c.obj	8adb1e0575a78ab8
+6704	7693	7858503055371636	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/ap/sta_info.c.obj	be8cdc25697c3bb6
+6815	7717	7858503056472716	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/ap/comeback_token.c.obj	65f53612cce8e839
+55190	55682	7858503540225187	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/mpi_periph.c.obj	490bd151472c7584
+6551	7728	7858503054060996	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/ap/pmksa_cache_auth.c.obj	5adba3511c1ffb74
+6254	7753	7858503051011201	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/ap/wpa_auth.c.obj	42a28d2f6f7df230
+97739	98315	7858503965707397	esp-idf/app_trace/libapp_trace.a	aabe0da586bb1254
+19706	20694	7858503185373164	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/sys.c.obj	a214038a77366738
+15166	16367	7858503140089190	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/des-internal.c.obj	291f0ae67afed75a
+6876	7870	7858503057089962	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/common/dragonfly.c.obj	1f1b1e0b09032498
+36598	37982	7858503354480481	esp-idf/esp_driver_pcnt/CMakeFiles/__idf_esp_driver_pcnt.dir/src/pulse_cnt.c.obj	9b3dbf9e5c44bcfe
+6887	7886	7858503057190970	esp-idf/esp_adc/libesp_adc.a	81889371a96572e9
+24236	25304	7858503230690650	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/ipcp.c.obj	78b7584e874ac0f9
+6760	7987	7858503055985385	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/ap/ieee802_11.c.obj	a33eb46a59973a22
+49174	50191	7858503480074815	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/timers.c.obj	44f025991fb22b78
+69683	70848	7858503685309904	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls12_client.c.obj	982e25d29433d404
+28240	29106	7858503270729902	esp-idf/esp_phy/CMakeFiles/__idf_esp_phy.dir/src/phy_override.c.obj	d45df080ff0e54b9
+6983	8222	7858503058148832	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/common/wpa_common.c.obj	28421299c344626a
+7564	8349	7858503063969462	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/utils/bitfield.c.obj	1a0583a133180bba
+12592	13653	7858503114306815	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/wps/wps_attr_parse.c.obj	4221e20971e1f4ac
+7694	8570	7858503065262568	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/aes-siv.c.obj	da2c01b9c8c4d304
+73733	74507	7858503725731384	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ecdsa.c.obj	cfc876b1aa0205a7
+7717	8605	7858503065491397	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/sha256-kdf.c.obj	3b07e4ec38c8f8db
+35544	36624	7858503343766246	esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_oper.c.obj	bdc50190f075da08
+7731	8636	7858503065640466	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/ccmp.c.obj	75c5ff5af8a6a566
+31687	32726	7858503305303788	esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_common.c.obj	77fc782706989c59
+71676	72227	7858503705089080	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/aesni.c.obj	803538e2415756d1
+7870	8757	7858503067025151	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/crypto_ops.c.obj	f74e9269d39303cb
+98287	98856	7858503971195670	esp-idf/espcoredump/libespcoredump.a	c67fe225016af504
+7886	8773	7858503067185143	esp-idf/esp-tls/libesp-tls.a	4ded5e694484af66
+7753	8789	7858503065852785	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/aes-gcm.c.obj	83e7012417bf7d9e
+61375	62006	7858503602074893	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/startup.c.obj	aa983b53d70c4ff0
+7987	8821	7858503068197802	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/dh_group5.c.obj	4bc73f595d429401
+57806	58359	7858503566393306	esp-idf/hal/CMakeFiles/__idf_hal.dir/uart_hal_iram.c.obj	b2cd4cb72976bd36
+75868	76944	7858503747005993	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pkparse.c.obj	abe74d0923f42149
+8514	9453	7858503073574781	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/sha1-tlsprf.c.obj	d0e63b8e49397785
+8370	9468	7858503072549862	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/ms_funcs.c.obj	7397e80ce48f97f0
+80283	80526	7858503793467878	bootloader-prefix/src/bootloader-stamp/bootloader-mkdir	a3976dc35671fbe0
+8585	9487	7858503074261838	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/sha256-tlsprf.c.obj	46825d62151988a0
+29110	30649	7858503279420920	esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/timer_legacy.c.obj	1368fd0466fae162
+10236	10332	7858588038000294	CMakeFiles/grua_poste_mecanica.elf.dir/project_elf_src_esp32.c.obj	789ad4fe148966a2
+72817	73290	7858503716490712	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/chacha20.c.obj	d49faa457ed89ddd
+8758	9526	7858503075896192	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/sha1-prf.c.obj	d617b41f317be058
+47880	48759	7858503467138674	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/newlib_init.c.obj	f208bee413c1e85
+55904	56560	7858503547364970	esp-idf/heap/CMakeFiles/__idf_heap.dir/port/esp32/memory_layout.c.obj	1db8a42d10096677
+94147	95128	7858503929785650	esp-idf/mqtt/CMakeFiles/__idf_mqtt.dir/esp-mqtt/lib/mqtt_msg.c.obj	d5112bb36d48918c
+8773	9698	7858503076055969	esp-idf/http_parser/libhttp_parser.a	f3a3152332067c0
+19332	20527	7858503181643899	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/pbuf.c.obj	84c0002a5c4517b0
+31270	32946	7858503301081187	esp-idf/esp_driver_ledc/CMakeFiles/__idf_esp_driver_ledc.dir/src/ledc.c.obj	acd38c5444957bc3
+86310	87225	7858503851415111	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/common/protocomm.c.obj	806da82d3e3a4c85
+9487	10367	7858503083201769	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/chap.c.obj	f7a6e6ab5b060b16
+29599	31435	7858503284320072	esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/mcpwm_legacy.c.obj	3084684444db20a0
+34914	35967	7858503337471656	esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_cmpr.c.obj	606313dafb22cc6e
+9301	10379	7858503081864182	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/sha1-tprf.c.obj	c175be6117fcfd8e
+15892	17282	7858503147239732	esp-idf/esp_coex/libesp_coex.a	1b95c1e19432d7bc
+95099	96212	7858503939310006	esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs_api.c.obj	bf3f6d1cb03d048a
+9471	10399	7858503083064906	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/common/ieee802_11_common.c.obj	ffcc1227898fd39f
+9699	10594	7858503085315053	esp-idf/esp_wifi/libesp_wifi.a	424df843512bf70f
+45388	46056	7858503442202931	esp-idf/esp_timer/CMakeFiles/__idf_esp_timer.dir/src/ets_timer_legacy.c.obj	793868579360d80a
+9550	10643	7858503083814446	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/eap_common.c.obj	7fa2e28fe0ca0ce1
+28343	28978	7858503271819847	esp-idf/esp_phy/CMakeFiles/__idf_esp_phy.dir/src/lib_printf.c.obj	164bf7fd86f5de0a
+33839	34733	7858503326861393	esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_init.c.obj	ae342363c5bac49f
+73042	73678	7858503718804689	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/chachapoly.c.obj	fda04d94551faad1
+9726	10799	7858503085577105	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/eap_peap_common.c.obj	a93b92f731c089c2
+9527	10926	7858503083577781	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/eap.c.obj	9efc83a42bf53eb6
+60613	61255	7858503594460590	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_gpio.c.obj	e306f160841dd376
+9713	10984	7858503085480886	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/eap_peap.c.obj	36a4958fa2fa381c
+10368	11450	7858503091993286	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/eap_tls.c.obj	598fbac16c987f6b
+10488	11469	7858503093200170	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/mschapv2.c.obj	7e1cb90933c4aa60
+10399	11779	7858503092311223	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/eap_ttls.c.obj	86ff8feff133233e
+36164	36869	7858503349961425	esp-idf/esp_driver_spi/CMakeFiles/__idf_esp_driver_spi.dir/src/gpspi/spi_dma.c.obj	b2eb371636dee9f0
+10381	11921	7858503092191177	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/eap_tls_common.c.obj	b80e75c0cc89f8dc
+49010	50093	7858503478422996	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/queue.c.obj	7baf5e9e42bf70d
+51991	52806	7858503508293119	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp_clk_tree_common.c.obj	cf17c9cf8ea888a8
+10749	12019	7858503095814589	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/eap_fast_pac.c.obj	bd6ced3ce7313e5b
+10800	12054	7858503096319158	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/rsn_supp/pmksa_cache.c.obj	663cb989554eea35
+60320	60843	7858503591530563	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_crc.c.obj	d79ca8678f0dc2fb
+10994	12178	7858503098257372	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/rsn_supp/wpa_ie.c.obj	2506e42ad8148796
+83387	83942	7858503822300084	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xtensa_intr_asm.S.obj	349df64197b650b6
+10596	12269	7858503094283975	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/eap_peer/eap_fast.c.obj	6ec27ee75ffcfca5
+12081	13249	7858503109212504	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/utils/json.c.obj	a3054a1cbddf1056
+36708	37157	7858503355410191	esp-idf/esp_driver_i2c/libesp_driver_i2c.a	bdaeeac80b46e47
+11457	12573	7858503102885390	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/utils/base64.c.obj	9fded5c2797a0976
+31377	32447	7858503302088911	esp-idf/esp_driver_i2c/CMakeFiles/__idf_esp_driver_i2c.dir/i2c_common.c.obj	7460e51d47a36e6b
+85793	86504	7858503846243510	esp-idf/unity/CMakeFiles/__idf_unity.dir/unity_utils_memory.c.obj	55d2e2714c63421d
+43364	44226	7858503421958840	esp-idf/esp_event/CMakeFiles/__idf_esp_event.dir/default_event_loop.c.obj	9fc062c2b20cd438
+63535	64350	7858503623658336	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/debug_helpers.c.obj	4cd2a95d9b831ee8
+11664	12635	7858503105028262	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/utils/ext_password.c.obj	3a13a6b96bb9a7b1
+65697	66723	7858503645292254	esp-idf/esp_mm/CMakeFiles/__idf_esp_mm.dir/esp_mmu_map.c.obj	1b95b88e396e0c59
+11488	12721	7858503103200359	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/utils/common.c.obj	3442d602fd70b353
+87949	88761	7858503867835922	esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/WL_Ext_Perf.cpp.obj	4390348ef6b2839c
+10967	12855	7858503097985551	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/rsn_supp/wpa.c.obj	1deb8487c61e22a
+61555	62704	7858503603873494	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/system_time.c.obj	76822ad545929b2c
+29948	32020	7858503287811607	esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/rmt_legacy.c.obj	9c4a94ba8fe267ea
+91753	92836	7858503905846855	esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/src/esp_local_ctrl.c.obj	c861323dec37145
+64754	65611	7858503636023531	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_mxic_opi.c.obj	5dd00b1e009932fd
+11789	12902	7858503106219376	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/utils/uuid.c.obj	67572fbba94263f6
+11941	13051	7858503107735069	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/utils/wpabuf.c.obj	6fc776edef57a452
+71344	72357	7858503701817791	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509write_crt.c.obj	f7d612afdb8cfbba
+12182	13302	7858503110148392	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/wps/wps.c.obj	2df39e4c318f4e48
+63641	64420	7858503624740994	esp-idf/log/liblog.a	eb7e7544034872c0
+12269	13488	7858503111001490	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/wps/wps_attr_build.c.obj	d37b3c9da2d94752
+12793	13901	7858503116414000	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/wps/wps_common.c.obj	b3250de5bb41f982
+51858	52607	7858503506896635	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/io_mux.c.obj	d7aa101d62da0b9c
+12666	13952	7858503115151844	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/wps/wps_attr_process.c.obj	70a92552cf4e3fa5
+91824	92450	7858503906570882	esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/proto-c/esp_local_ctrl.pb-c.c.obj	1ac0c6bac3d8ae6c
+13254	14084	7858503121197169	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/esp_wpa2_api_port.c.obj	cd245110b32b7654
+73224	73841	7858503720560510	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/constant_time.c.obj	2bb26184f31425d2
+12950	14110	7858503117845493	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/common/sae_pk.c.obj	60a2b1ee00c7d5d4
+92677	93126	7858503915077639	esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_sha.c.obj	a65e08d908ca7876
+12909	14156	7858503117411479	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/wps/wps_enrollee.c.obj	2368d912c707e556
+56989	57784	7858503558206538	esp-idf/hal/CMakeFiles/__idf_hal.dir/mpu_hal.c.obj	56b90f3b82673231
+13069	14502	7858503119121514	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/esp_eap_client.c.obj	d5acc637bf421868
+24475	25785	7858503233070773	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/ppp.c.obj	8a26817aed72376f
+85774	86444	7858503846062629	esp-idf/unity/CMakeFiles/__idf_unity.dir/unity_utils_cache.c.obj	de81d5f293714cc3
+37135	42857	7858503359690275	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_handle_locked.cpp.obj	193d22b26ef9015a
+13494	14586	7858503123374691	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/esp_wpas_glue.c.obj	e83c40cb395ce958
+98704	99043	7858503975361088	esp-idf/wifi_provisioning/libwifi_provisioning.a	5649fcc62d9b78c2
+13671	14843	7858503125030923	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/esp_common.c.obj	3c6bea609a250715
+87308	88318	7858503861407931	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/crypto/srp6a/esp_srp.c.obj	8984067bdeed66b1
+13992	15108	7858503128244926	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/esp_owe.c.obj	cfc41968fb047b06
+29643	31249	7858503284742799	esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/pcnt_legacy.c.obj	c2e27dcac63c7d25
+82869	83374	7858503817006550	esp-idf/esp_pm/CMakeFiles/__idf_esp_pm.dir/pm_trace.c.obj	c64c526dd9191a62
+14099	15306	7858503129301201	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/esp_hostap.c.obj	97d65001dc08f177
+14160	15326	7858503129928421	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/crypto/fastpbkdf2.c.obj	b09b1f89dbbac8d2
+80763	80883	7858503797022619	bootloader-prefix/src/bootloader-stamp/bootloader-patch	e25a2699d74412cb
+78569	79176	7858503774006669	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/esp_hardware.c.obj	5c38f9e21bf01638
+13908	15356	7858503127414596	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/esp_wps.c.obj	30f14839af23a1f2
+35765	36852	7858503346039070	esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_timer.c.obj	8659c16b5c5d47c5
+73133	73900	7858503719744307	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/cipher_wrap.c.obj	d1751cb7c60b7a63
+14591	15884	7858503134237031	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/crypto/crypto_mbedtls-bignum.c.obj	6f05ce27478e51da
+14141	16112	7858503129766133	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/crypto/tls_mbedtls.c.obj	74639ded243dc16a
+72498	73035	7858503713301026	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/bignum_mod_raw.c.obj	eb20429c3f8f8545
+19321	20622	7858503181543321	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/netif.c.obj	208d2b63833a0aa2
+25306	26560	7858503241397008	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/pppcrypt.c.obj	b25bea93862e56dc
+22025	22955	7858503208573962	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv6/ip6_addr.c.obj	d24bf9230cdce564
+74030	74646	7858503728634686	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ecp_curves_new.c.obj	1097db785b6097f2
+15108	16257	7858503139406357	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/rc4.c.obj	fb699128da1180cd
+65883	66360	7858503647148877	esp-idf/esp_mm/CMakeFiles/__idf_esp_mm.dir/port/esp32/ext_mem_layout.c.obj	58b66703b8751f9f
+90417	91190	7858503892496378	esp-idf/esp_https_server/libesp_https_server.a	29aedc8e627b387d
+15306	16322	7858503141391783	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/aes-wrap.c.obj	6e92bbdfa2bf6f27
+14810	16445	7858503136525103	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/crypto/crypto_mbedtls-rsa.c.obj	2107b43e520a096
+79008	79621	7858503778398769	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/aes/esp_aes_common.c.obj	4dc76a83ffb157a3
+15341	16464	7858503141744854	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/aes-unwrap.c.obj	369f618303929d98
+15359	16478	7858503141914822	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/crypto/aes-ccm.c.obj	c03cf376ce8800bb
+14852	16670	7858503136908710	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/crypto/crypto_mbedtls-ec.c.obj	75d522abd40cf672
+16382	17438	7858503152148160	esp-idf/esp_netif/CMakeFiles/__idf_esp_netif.dir/lwip/esp_netif_sntp.c.obj	84e41e0e144ac959
+16453	17453	7858503152877860	esp-idf/esp_netif/CMakeFiles/__idf_esp_netif.dir/lwip/esp_netif_lwip_defaults.c.obj	64c099be27d22e87
+17305	19385	7858503161375955	esp-idf/wpa_supplicant/libwpa_supplicant.a	b13a434a2a00531
+24410	25692	7858503232423058	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/mppe.c.obj	580fc4351517e92a
+33940	35273	7858503328360329	esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_io.c.obj	e88f26b4b5068e96
+16466	17463	7858503152981941	esp-idf/esp_netif/CMakeFiles/__idf_esp_netif.dir/lwip/netif/wlanif.c.obj	21288d116cb287b1
+88096	88477	7858503869286221	esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/crc32.cpp.obj	ff3e265754abce1e
+85284	86703	7858503841161317	esp-idf/protobuf-c/CMakeFiles/__idf_protobuf-c.dir/protobuf-c/protobuf-c/protobuf-c.c.obj	e8d5e06ba23941c1
+57614	58416	7858503564469376	esp-idf/hal/CMakeFiles/__idf_hal.dir/spi_flash_hal_iram.c.obj	a852a752f9e0f66
+48552	49326	7858503473847061	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/port/esp_time_impl.c.obj	4a5957b12815c711
+16488	17501	7858503153238142	esp-idf/esp_netif/CMakeFiles/__idf_esp_netif.dir/lwip/netif/ethernetif.c.obj	9e75080e1c9f58a6
+21268	22393	7858503201003016	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv4/ip4.c.obj	e44171b6073c2415
+56482	57001	7858503553148659	esp-idf/log/CMakeFiles/__idf_log.dir/src/os/log_write.c.obj	9120beb3c1b52116
+80049	80487	7858503788811802	esp-idf/mbedtls/mbedtls/3rdparty/everest/CMakeFiles/everest.dir/library/x25519.c.obj	331f6120ed7398b0
+16689	17724	7858503155364273	esp-idf/esp_netif/CMakeFiles/__idf_esp_netif.dir/lwip/netif/esp_pbuf_ref.c.obj	76462fbd825073e0
+92168	92666	7858503910096712	esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_init.c.obj	3af4c499a4f7aa95
+34633	35901	7858503334641610	esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_pdm.c.obj	4d89921d9fb00686
+16851	17945	7858503157255980	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/apps/sntp/sntp.c.obj	d1c263e652c203e7
+16324	18000	7858503151587647	esp-idf/esp_netif/CMakeFiles/__idf_esp_netif.dir/lwip/esp_netif_lwip.c.obj	50708885b8a28d72
+43567	44455	7858503424059783	esp-idf/esp_event/CMakeFiles/__idf_esp_event.dir/esp_event_private.c.obj	1857017bde74be7a
+52990	54283	7858503518223017	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_clock_output.c.obj	4cb63d35533219c9
+55611	56139	7858503544443131	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/rtc_io_periph.c.obj	259bab7700419eb3
+16932	18059	7858503157823232	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/api/api_lib.c.obj	393b903f86a6d0c5
+67498	68451	7858503663306711	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/idf/bootloader_sha.c.obj	4a04a171ab8b542c
+17454	18354	7858503162861960	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/api/if_api.c.obj	850dcd0697d11220
+24377	25622	7858503232090092	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/lcp.c.obj	e9b3d387e036f0dc
+79598	80369	7858503784431545	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/aes/esp_aes_gcm.c.obj	1c20ede0e826d23b
+70619	71756	7858503694515761	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509.c.obj	41b8d4142c1df84c
+17464	18381	7858503162958913	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/api/netbuf.c.obj	fea420851195df32
+78831	79585	7858503777080316	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/esp_timing.c.obj	a172d782de20ad1c
+33589	34688	7858503324217232	esp-idf/esp_driver_sdmmc/CMakeFiles/__idf_esp_driver_sdmmc.dir/src/sdmmc_host.c.obj	25d7293b4ac9e9ca
+17502	18418	7858503163330789	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/api/netdb.c.obj	656c3aa2604e5921
+17731	18812	7858503166013421	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/api/netifapi.c.obj	4f4d2bb279e5292a
+18072	19138	7858503169044806	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/apps/sntp/sntp.c.obj	3d6b3b27e2af915c
+65613	66235	7858503644451633	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_os_func_noos.c.obj	fb42ff8918adfdc4
+18023	19208	7858503168624360	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/api/tcpip.c.obj	b99d072264d9c4de
+54387	54823	7858503532195555	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/gpio_periph.c.obj	fbf547f079d64aba
+18382	19321	7858503172138146	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/def.c.obj	2a21bbe96ed5eba5
+18419	19332	7858503172510260	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/inet_chksum.c.obj	a4d97c4379e64475
+18355	19340	7858503171865992	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/apps/netbiosns/netbiosns.c.obj	3d2e43a9e7cf382a
+18404	19676	7858503172361432	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/dns.c.obj	a441da6a981d0fd0
+18520	19838	7858503173517205	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/init.c.obj	be0e6bceb9162426
+48334	48911	7858503471665605	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/realpath.c.obj	df5bedaff8097cc5
+17964	19986	7858503167956571	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/api/sockets.c.obj	2aa972177d28e8d3
+77631	78360	7858503764643382	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_its_file.c.obj	64191bdc56df86b0
+18848	20129	7858503177156805	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ip.c.obj	2f060803cf1f60de
+19386	20273	7858503182167756	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/stats.c.obj	3bf1b340b9dbc8d9
+34540	35639	7858503333717390	esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_std.c.obj	4cceb0c159d73d7a
+19156	20331	7858503180059512	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/mem.c.obj	7d7593ca8c362014
+50407	51020	7858503492399789	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/cpu_region_protect.c.obj	f890142afcde7327
+20000	21384	7858503188315561	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/tcp_in.c.obj	3be998e371294544
+87384	88096	7858503862155731	esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/Partition.cpp.obj	ba76abe3224a5bd1
+61766	62847	7858503606061182	esp-idf/soc/libsoc.a	4cf98e04939b3bcf
+20298	21408	7858503191376593	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/timeouts.c.obj	55686f4972e3bd4c
+73391	74028	7858503722345071	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/dhm.c.obj	972a4b89f80633d
+46842	47821	7858503457217852	esp-idf/sdmmc/libsdmmc.a	708103613cc6a893
+63102	63535	7858503619337406	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/esp_ipc_isr_handler.S.obj	ca3ab930496ebc3c
+20130	21423	7858503189624818	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/tcp_out.c.obj	d5bc9fed296eb7c2
+20318	21455	7858503191519193	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/udp.c.obj	7dfcf01710fdc327
+19841	21536	7858503186728547	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/tcp.c.obj	db15ad8965941a0c
+30677	32227	7858503295260914	esp-idf/driver/CMakeFiles/__idf_driver.dir/twai/twai.c.obj	ee239ae788ecfb94
+20537	21644	7858503193688855	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv4/etharp.c.obj	5eeff13ebdca8e
+23325	24410	7858503221571342	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/chap_ms.c.obj	90e1ef0fb076c8b2
+54654	55111	7858503534857696	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/adc_periph.c.obj	318674e10c1755f6
+89921	90777	7858503887535756	esp-idf/esp_eth/CMakeFiles/__idf_esp_eth.dir/src/phy/esp_eth_phy_ip101.c.obj	68d1f89f1b9196c1
+20622	21750	7858503194541508	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv4/icmp.c.obj	a9fe0f0110e3cd76
+97319	98078	7858503961516379	esp-idf/espressif__led_strip/CMakeFiles/__idf_espressif__led_strip.dir/src/led_strip_api.c.obj	d24713fc611ec2dd
+20527	21933	7858503193598313	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv4/dhcp.c.obj	1d436e115aa5bf7e
+28992	30138	7858503278249395	esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/adc_dma_legacy.c.obj	c9ca74581d19e3ba
+25531	26538	7858503243644348	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/pppoe.c.obj	d82818d3b74f4715
+54690	55182	7858503535214795	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/spi_periph.c.obj	f240a71ba052a930
+20694	22008	7858503195295699	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv4/igmp.c.obj	6459eb7b6d7c0c07
+21411	22364	7858503202475609	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv4/ip4_addr.c.obj	c52f879eea728896
+46060	47184	7858503448917107	esp-idf/pthread/CMakeFiles/__idf_pthread.dir/pthread.c.obj	2aa5b64a213a2e25
+83822	84778	7858503826541514	esp-idf/console/CMakeFiles/__idf_console.dir/linenoise/linenoise.c.obj	b940667bd541746f
+21434	22373	7858503202662337	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv4/ip4_frag.c.obj	72a6100b6935908c
+93383	94145	7858503922148001	esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/src/ffunicode.c.obj	242ee6d944e01e38
+21388	22405	7858503202300080	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv4/ip4_napt.c.obj	604dc58520e71cf3
+57797	58535	7858503566296319	esp-idf/hal/CMakeFiles/__idf_hal.dir/uart_hal.c.obj	706cf2836a25b798
+89538	90416	7858503883698564	esp-idf/esp_eth/CMakeFiles/__idf_esp_eth.dir/src/phy/esp_eth_phy_generic.c.obj	8898070b9acddc95
+21469	22495	7858503203016423	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv6/dhcp6.c.obj	6c59ae970771d31c
+28107	29082	7858503269460227	esp-idf/esp_vfs_console/CMakeFiles/__idf_esp_vfs_console.dir/vfs_console.c.obj	c0512af30e42085c
+80648	80762	7858503795795210	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-update	ae83a6cad6306134
+21649	22841	7858503204831222	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv6/icmp6.c.obj	b73a4821241584a7
+21782	22872	7858503206861445	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv6/inet6.c.obj	99d333f91b333bca
+22431	23345	7858503212638848	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/bridgeif.c.obj	1666e60200ed428b
+416	517	7858599680443496	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+22405	23305	7858503212373459	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ethernet.c.obj	3176e98591cd86dc
+22365	23325	7858503211968177	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv6/ip6_frag.c.obj	b96453671333384a
+52807	53571	7858503516389943	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/mspi_timing_tuning.c.obj	a70f156e08f4a854
+78711	79274	7858503775419321	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/esp_mem.c.obj	c03636eb7fe0f8f
+22374	23458	7858503212065461	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv6/mld6.c.obj	89a9d43d1a855372
+65637	66612	7858503644689389	esp-idf/esp_rom/libesp_rom.a	91db5f5e809882a1
+47839	48311	7858503466706680	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/getentropy.c.obj	26f7a8d15d3726b5
+349	415	7858599678865698	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+22393	24029	7858503212261825	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv6/nd6.c.obj	3dc4ebe3d781f41f
+23305	24475	7858503221378425	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/chap-new.c.obj	6d5c057fcdc3f732
+22864	24162	7858503216958439	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/slipif.c.obj	1360d4d90ecdf11d
+46768	47681	7858503456068973	esp-idf/pthread/CMakeFiles/__idf_pthread.dir/pthread_local_storage.c.obj	f79569279eac1ebc
+50622	51506	7858503494551428	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/clk_ctrl_os.c.obj	c68d2539dac9ae75
+57202	57881	7858503560342544	esp-idf/hal/CMakeFiles/__idf_hal.dir/mmu_hal.c.obj	c391f82bab131f35
+22872	24223	7858503217045616	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/auth.c.obj	a3f36ea72563f601
+44244	45381	7858503430801803	esp-idf/esp_driver_gptimer/CMakeFiles/__idf_esp_driver_gptimer.dir/src/gptimer.c.obj	536a0f8b72b8a524
+22967	24308	7858503217992908	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/ccp.c.obj	18df0ff153f8bbb4
+54193	54654	7858503530540964	esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/esp_crypto_lock.c.obj	1e75b572b8fd100d
+23170	24376	7858503220070806	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/chap-md5.c.obj	365ff420adc28a54
+93147	94026	7858503919799035	esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio.c.obj	a1f4bf5b1b6f0efc
+23348	24391	7858503221811375	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/demand.c.obj	da71803af1672aa8
+53516	54229	7858503523478484	esp-idf/esp_driver_uart/libesp_driver_uart.a	1106f8e65115ae64
+23458	24427	7858503222908131	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/eap.c.obj	95cc24ff70bd1b75
+23550	24502	7858503223814084	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/ecp.c.obj	49ab35bc968264dd
+24213	25521	7858503230453338	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/fsm.c.obj	a910ef5db915cde2
+46939	47724	7858503457827588	esp-idf/pthread/CMakeFiles/__idf_pthread.dir/pthread_semaphore.c.obj	efdaf62574694062
+24053	25540	7858503228857052	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/eui64.c.obj	8cc6e7b46380ddee
+56490	57201	7858503553230489	esp-idf/log/CMakeFiles/__idf_log.dir/src/buffer/log_buffers.c.obj	b1d937cf08dbd5bc
+205	461	7858632061298177	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+70003	70498	7858503688340546	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_server.c.obj	433f04744fe40355
+66024	66626	7858503648807988	esp-idf/esp_mm/CMakeFiles/__idf_esp_mm.dir/cache_esp32.c.obj	490e6c9000aaa0e9
+24318	25570	7858503231498750	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/ipv6cp.c.obj	e48ed83ab4b00df9
+36857	43563	7858503356920107	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_page.cpp.obj	5995fbf854ee9c28
+53539	54425	7858503523744123	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_time.c.obj	fc5a4b03ca06625
+24432	25714	7858503232671743	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/multilink.c.obj	d781494a32ac45ee
+55635	56298	7858503544670238	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdio_slave_periph.c.obj	58a40b3190a3cd31
+58544	59101	7858503573773767	esp-idf/hal/CMakeFiles/__idf_hal.dir/pcnt_hal.c.obj	760414708ec38c4d
+24502	25723	7858503233350767	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/pppapi.c.obj	b5acd60374f25833
+48235	49173	7858503470675472	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/stdatomic.c.obj	17048b33aba2b7bc
+25570	26432	7858503244029077	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/pppos.c.obj	60d8150dc150664
+29223	31035	7858503280559152	esp-idf/driver/CMakeFiles/__idf_driver.dir/i2c/i2c.c.obj	2f49337dddb2bf5a
+25692	26552	7858503245252173	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/vj.c.obj	130b460e55825021
+93500	94239	7858503923324038	esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_sdmmc.c.obj	979a14d4059f260d
+37158	37800	7858503359995170	esp-idf/esp_driver_sdm/libesp_driver_sdm.a	5a07a29b0be13200
+25715	26724	7858503245463280	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/port/hooks/tcp_isn_default.c.obj	21fd72206d584d38
+27483	29001	7858503263165769	esp-idf/vfs/CMakeFiles/__idf_vfs.dir/vfs.c.obj	9529a90fbefd819a
+25785	27158	7858503246171980	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/port/debug/lwip_debug.c.obj	4a096fc1957f06c8
+32590	33830	7858503314233050	esp-idf/esp_driver_dac/CMakeFiles/__idf_esp_driver_dac.dir/dac_continuous.c.obj	48e3229393adafe4
+33294	34338	7858503321291232	esp-idf/esp_driver_sdspi/CMakeFiles/__idf_esp_driver_sdspi.dir/src/sdspi_host.c.obj	e6b5ce8866c9299a
+47821	48800	7858503466532021	esp-idf/esp_driver_i2s/libesp_driver_i2s.a	18a68f33a6e0f7ad
+74359	75356	7858503731915868	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/gcm.c.obj	f7f85caad4a724e8
+26517	27372	7858503253491192	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/port/esp32xx/vfs_lwip.c.obj	79ac51d18fe315cd
+56973	57453	7858503558092345	esp-idf/hal/CMakeFiles/__idf_hal.dir/hal_utils.c.obj	351386b060496a2e
+79627	80282	7858503784580574	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/md/esp_md.c.obj	3d0b843556ed0adf
+26538	27382	7858503253701233	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/apps/ping/esp_ping.c.obj	d27cee008b407e18
+50161	50893	7858503489976020	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/cpu.c.obj	e93b6dd8f3a6ae8
+53037	54184	7858503518704798	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk.c.obj	8c0b56090bf5d64c
+91018	91808	7858503898504272	esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_panel_ops.c.obj	1fe1335168a9624
+57453	57969	7858503562840759	esp-idf/hal/CMakeFiles/__idf_hal.dir/color_hal.c.obj	3d147b5db65d2e4b
+26484	27411	7858503253160811	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/port/acd_dhcp_check.c.obj	91c0fb4531a1cc48
+40082	42771	7858503389487203	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_partition_lookup.cpp.obj	3bc5861aa3153ccd
+79111	80048	7858503779436531	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/sha/parallel_engine/sha.c.obj	a5305ec0536b0c95
+26465	27444	7858503252971461	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/port/freertos/sys_arch.c.obj	84b7bdb9e116a9f4
+69253	70036	7858503680918775	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_cookie.c.obj	6e947ada446d2ccd
+55299	55766	7858503541316201	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/twai_periph.c.obj	54c04ada595599b1
+8474	9309	7858599760090386	grua_poste_mecanica.elf	2fa9a5f92ba3863
+26552	27483	7858503253844084	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/apps/ping/ping.c.obj	4ee760196c24b71c
+83525	84307	7858503823570991	esp-idf/mbedtls/libmbedtls.a	322cdacdcd2f7200
+26561	27497	7858503253925464	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/apps/ping/ping_sock.c.obj	99b094843dc017ca
+26439	27515	7858503252715576	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/port/sockets_ext.c.obj	f0fb1d8e355d5b8b
+90781	91767	7858503896303832	esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_panel_nt35510.c.obj	8c565c2414b8c5d5
+26676	27636	7858503255085596	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/polarssl/arc4.c.obj	d022225218bfd2ef
+96265	96923	7858503950984215	esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/wifi_ctrl.c.obj	e06049daaf502473
+26749	28098	7858503255799112	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/polarssl/des.c.obj	61300fa5c2a18cf8
+27372	28235	7858503262042248	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/polarssl/md5.c.obj	bca458dc470a0671
+27382	28399	7858503262132761	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/polarssl/sha1.c.obj	a901e1975cd053a2
+54810	55299	7858503536419497	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/rmt_periph.c.obj	f58dcdba3195e69f
+27498	28576	7858503263304517	esp-idf/vfs/CMakeFiles/__idf_vfs.dir/vfs_eventfd.c.obj	7e330509d7ac7dc1
+37039	43634	7858503358719293	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_storage.cpp.obj	232d1263b00206e1
+27516	28753	7858503263481924	esp-idf/vfs/CMakeFiles/__idf_vfs.dir/vfs_semihost.c.obj	de2c1ae4f78dd9ad
+49507	50407	7858503483385122	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/stream_buffer.c.obj	4754cf6297ce1d9e
+27636	28766	7858503264692568	esp-idf/vfs/CMakeFiles/__idf_vfs.dir/nullfs.c.obj	e417f373e7e4c5cd
+77508	78452	7858503763405864	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_slot_management.c.obj	593edf01a386de68
+28608	29223	7858503274398310	esp-idf/esp_phy/CMakeFiles/__idf_esp_phy.dir/esp32/phy_init_data.c.obj	19d023262f584397
+28401	29309	7858503272364850	esp-idf/esp_phy/CMakeFiles/__idf_esp_phy.dir/src/phy_common.c.obj	9f30c1c9136e8288
+97002	97730	7858503958353948	esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/proto-c/wifi_config.pb-c.c.obj	1be821570167acd3
+51867	52670	7858503506993302	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/esp_clk_tree.c.obj	ef5bbeb4929ee1b2
+63951	64660	7858503627833229	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/soc/esp32/reset_reason.c.obj	a4459668d2e114da
+27447	29321	7858503262805002	esp-idf/esp_netif/libesp_netif.a	9d2cf156b90ca7b
+28588	29576	7858503274200475	esp-idf/esp_phy/CMakeFiles/__idf_esp_phy.dir/src/phy_init.c.obj	484401beec75ec06
+31408	32590	7858503302404663	esp-idf/esp_driver_i2c/CMakeFiles/__idf_esp_driver_i2c.dir/i2c_slave.c.obj	91aa8d6aaaed814e
+28754	29625	7858503275850120	esp-idf/esp_phy/CMakeFiles/__idf_esp_phy.dir/src/btbb_init.c.obj	f40d2bfdc09242f0
+77751	79156	7858503765837835	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/rsa.c.obj	4909b4261f9c0a5d
+50737	51723	7858503495716236	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/intr_alloc.c.obj	88a09406969d0f07
+29097	29945	7858503279303906	esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/esp32/dac_legacy.c.obj	dc43b32062cf9b51
+29001	30022	7858503278332620	esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/dac_common_legacy.c.obj	10e76349afd4ccbb
+43641	45778	7858503424739197	esp-idf/esp_driver_uart/CMakeFiles/__idf_esp_driver_uart.dir/src/uart.c.obj	c34e01fa0c4627a4
+28766	30087	7858503275990620	esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/adc_legacy.c.obj	ea523fa24aff0805
+52670	53436	7858503515025450	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/rtc_wdt.c.obj	985db561eab90045
+29322	31207	7858503281533530	esp-idf/lwip/liblwip.a	fc2cf64f7e63f67f
+30035	31285	7858503289072813	esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/sigma_delta_legacy.c.obj	5e19d8c5674e8777
+33464	34501	7858503322966180	esp-idf/esp_driver_sdmmc/CMakeFiles/__idf_esp_driver_sdmmc.dir/src/sdmmc_transaction.c.obj	b4bfd974f393a85d
+64983	65883	7858503638143219	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/cache_utils.c.obj	12027087a9a8894d
+30127	31391	7858503289597905	esp-idf/driver/CMakeFiles/__idf_driver.dir/touch_sensor/touch_sensor_common.c.obj	9fef30d62671a69b
+31060	32114	7858503298926823	esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/adc_i2s_deprecated.c.obj	69180477e8a248dc
+31207	32279	7858503300381938	esp-idf/vfs/libvfs.a	96558c28d467b434
+81276	81416	7858503801064380	esp-idf/mbedtls/mbedtls/3rdparty/everest/libeverest.a	48a5b0da0bb2fa41
+31435	32315	7858503302677767	esp-idf/esp_driver_sdm/CMakeFiles/__idf_esp_driver_sdm.dir/src/sdm.c.obj	e02ee5c5044d9f34
+31289	32759	7858503301215531	esp-idf/esp_driver_i2c/CMakeFiles/__idf_esp_driver_i2c.dir/i2c_master.c.obj	109942c6919fb25f
+32040	32923	7858503308838584	esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_encoder.c.obj	bea7e044fdfc39e2
+46144	47267	7858503449850618	esp-idf/pthread/CMakeFiles/__idf_pthread.dir/pthread_cond_var.c.obj	82ae0fce03910658
+50509	51354	7858503493425866	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_clk.c.obj	cbbb75b4b4726a18
+32283	33110	7858503311299762	esp-idf/esp_vfs_console/libesp_vfs_console.a	bf5b5a28653a9387
+32387	33235	7858503312363804	esp-idf/esp_driver_dac/CMakeFiles/__idf_esp_driver_dac.dir/dac_oneshot.c.obj	3b9a40d00484b44d
+34734	35922	7858503335657845	esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_cap.c.obj	cad9536e141778f9
+72359	73351	7858503712148626	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/bignum.c.obj	b675194c6e35f030
+56154	56899	7858503550039890	esp-idf/log/CMakeFiles/__idf_log.dir/src/os/log_timestamp.c.obj	dc436fa1229702ec
+32448	33394	7858503312794475	esp-idf/esp_driver_dac/CMakeFiles/__idf_esp_driver_dac.dir/dac_cosine.c.obj	7d6aa330ac957253
+63553	64100	7858503623858146	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/debug_stubs.c.obj	673500b8470f2ced
+78475	79122	7858503773246936	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/version.c.obj	3d3828e07d1069e4
+53388	54326	7858503522188043	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk_init.c.obj	a3e3d09e3f4b112a
+32119	33463	7858503309505597	esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_rx.c.obj	b0e167af1083f0d1
+75566	76341	7858503743985663	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pkcs12.c.obj	4d16efc0b3fc1870
+49581	50509	7858503484129448	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/portable/xtensa/port.c.obj	900844c708e9cac7
+42905	43531	7858503417371637	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_platform.cpp.obj	febad005e81b0bd9
+70499	71143	7858503693310264	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/esp_platform_time.c.obj	c90ab6be34309fd7
+32954	33589	7858503318086362	esp-idf/esp_driver_sdspi/CMakeFiles/__idf_esp_driver_sdspi.dir/src/sdspi_crc.c.obj	cd859826cbcb2ea
+32265	33625	7858503311033040	esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_tx.c.obj	80d2b8191d894a5d
+80883	104733	7858504035536292	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure	109358d54d3ab039
+55122	55721	7858503539538623	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/lcd_periph.c.obj	e6d2cf5ab457766b
+32733	33635	7858503315825942	esp-idf/esp_driver_dac/CMakeFiles/__idf_esp_driver_dac.dir/dac_common.c.obj	bc3e9f4dab3b0fb0
+65381	66408	7858503642136042	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/esp_flash_spi_init.c.obj	d0ed211ef6dd4ef6
+54902	55312	7858503537343106	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/i2s_periph.c.obj	b507f4db0c46a42b
+32763	33861	7858503315973618	esp-idf/esp_driver_dac/CMakeFiles/__idf_esp_driver_dac.dir/esp32/dac_dma.c.obj	f69147716219a447
+32937	34081	7858503317684580	esp-idf/esp_driver_sdio/CMakeFiles/__idf_esp_driver_sdio.dir/src/sdio_slave.c.obj	91dd13e552408da0
+63441	64143	7858503622741261	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/expression_with_stack_asm.S.obj	9a7462a3783c7083
+33394	34259	7858503322269816	esp-idf/esp_driver_sdspi/CMakeFiles/__idf_esp_driver_sdspi.dir/src/sdspi_transaction.c.obj	e4c6f5f6931c66fb
+59092	59868	7858503579247113	esp-idf/hal/CMakeFiles/__idf_hal.dir/adc_oneshot_hal.c.obj	1668677d30e7c2c9
+67760	68468	7858503665925083	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_table.c.obj	f15c70b402d5c4f7
+33635	34540	7858503324684506	esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_common.c.obj	daf1a9c19964d07f
+89268	90110	7858503881009661	esp-idf/esp_eth/CMakeFiles/__idf_esp_eth.dir/src/esp_eth_netif_glue.c.obj	59847a74451df94b
+33626	34633	7858503324579858	esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_cmd.c.obj	709f4e415fbdf6e2
+64100	64858	7858503629315287	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/soc/esp32/cache_err_int.c.obj	7d4df47fe4aed890
+82897	83800	7858503817303145	esp-idf/esp_driver_gpio/CMakeFiles/__idf_esp_driver_gpio.dir/src/rtc_io.c.obj	75ba910190c020ea
+45510	46132	7858503443425605	esp-idf/esp_timer/CMakeFiles/__idf_esp_timer.dir/src/esp_timer_impl_common.c.obj	f18fa1113f238bd0
+34355	34912	7858503331875172	esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sd_pwr_ctrl/sd_pwr_ctrl.c.obj	ba35f7c9489d7470
+60969	61710	7858503598013282	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_ipc.c.obj	ba4b2019a494ab3a
+48849	49578	7858503476815806	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/port_systick.c.obj	8767f5d3230522ec
+35488	36705	7858503343343740	esp-idf/esp_driver_ledc/libesp_driver_ledc.a	ade2270ec4221f6b
+34155	35155	7858503330307588	esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_mmc.c.obj	ad18891073fc8872
+34272	35454	7858503331223817	esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_sd.c.obj	81290b33f114fe2b
+90273	91264	7858503891252431	esp-idf/esp_hid/CMakeFiles/__idf_esp_hid.dir/src/esp_hidh.c.obj	e30016b9d6b70f64
+51777	52518	7858503506101616	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sar_periph_ctrl_common.c.obj	dc19f183a76d86f8
+34323	35467	7858503331566090	esp-idf/driver/libdriver.a	c2aa06ceaa4b0f05
+80526	80647	7858503794674899	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-download	41ce19ba7f273f2b
+97794	98287	7858503966296365	esp-idf/cmock/libcmock.a	74b12d1dac7f4bcb
+56381	57220	7858503552149751	esp-idf/cxx/libcxx.a	d711bd7b8e797a37
+34689	35543	7858503335197522	esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_platform.c.obj	35dc84d01be7d900
+35184	36164	7858503340309463	esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_com.c.obj	e989663d29ce2537
+50727	51475	7858503495586436	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/hw_random.c.obj	17e9fe72e5d48294
+35274	36590	7858503341048186	esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_fault.c.obj	aaaf90862ab7f364
+62822	63664	7858503616550871	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/esp_ipc_isr.c.obj	7e77851b098f8932
+66409	67110	7858503652409912	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_init.c.obj	c9f3cae0326fb939
+35681	36657	7858503345136690	esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_sync.c.obj	a5551c31d829acba
+59710	60308	7858503585420134	esp-idf/hal/CMakeFiles/__idf_hal.dir/spi_slave_hal.c.obj	c0dd7ee4e4df3929
+53552	54296	7858503523857217	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/chip_info.c.obj	742aa9edd633ffa0
+92767	93237	7858503915984209	esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_crc.c.obj	67c8ad30434a679f
+35458	36689	7858503342898497	esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_gen.c.obj	35d4e0fe6ff0929d
+35914	37123	7858503347462760	esp-idf/esp_driver_spi/CMakeFiles/__idf_esp_driver_spi.dir/src/gpspi/spi_common.c.obj	2b420a47905f77e0
+37833	40611	7858503367054495	esp-idf/esp_driver_rmt/libesp_driver_rmt.a	9e3801b77cb205f1
+78370	79111	7858503772094021	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/sha512.c.obj	30c91ab97bff2737
+82849	83525	7858503816803481	esp-idf/mbedtls/CMakeFiles/__idf_mbedtls.dir/esp_crt_bundle/esp_crt_bundle.c.obj	43993623140ed87a
+35926	37135	7858503347882967	esp-idf/esp_driver_spi/CMakeFiles/__idf_esp_driver_spi.dir/src/gpspi/spi_master.c.obj	69a9c613e5a77b64
+37994	40053	7858503368309492	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_partition.cpp.obj	771d6e7c9899e024
+36694	42896	7858503355266000	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_item_hash_list.cpp.obj	f84d00fabbcfddbd
+44465	45492	7858503433195168	esp-idf/esp_driver_gptimer/CMakeFiles/__idf_esp_driver_gptimer.dir/src/gptimer_common.c.obj	d34a2eb7dfb45d83
+97015	97672	7858503958470797	esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/proto-c/wifi_scan.pb-c.c.obj	6645677871e24bb7
+36672	42915	7858503355098628	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_cxx_api.cpp.obj	7b8bbf89fc7c48fd
+416	517	7858599680443496	CMakeFiles/bootloader-complete	139317203cb1fa15
+37125	42958	7858503359581856	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_handle_simple.cpp.obj	781765e6cda0f78c
+69600	71318	7858503684339201	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls.c.obj	c785f1e563b0198b
+40632	43005	7858503394643549	esp-idf/esp_driver_dac/libesp_driver_dac.a	81e0c8a49b07e2f4
+79863	80443	7858503786963994	esp-idf/mbedtls/mbedtls/3rdparty/p256-m/CMakeFiles/p256m.dir/p256-m_driver_entrypoints.c.obj	e0435cedeaa6e025
+36887	43363	7858503357193112	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_pagemanager.cpp.obj	959718467156f88b
+36642	43896	7858503354755127	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_api.cpp.obj	e45ec1d7a953e3ba
+80763	80883	7858503797022619	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch	e25a2699d74412cb
+42916	44023	7858503417482944	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_bootloader.c.obj	faa93e5169930fb1
+47282	47929	7858503461147786	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/assert.c.obj	64f797dca93f81d1
+43548	44666	7858503423864927	esp-idf/esp_event/CMakeFiles/__idf_esp_event.dir/esp_event.c.obj	57562ae8822e057a
+68325	69228	7858503671893395	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_utility.c.obj	b0c820e1fc960a5c
+80283	80526	7858503793467878	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir	a3976dc35671fbe0
+43906	45367	7858503427385403	esp-idf/esp_driver_uart/CMakeFiles/__idf_esp_driver_uart.dir/src/uart_vfs.c.obj	669c18939a5a2581
+72807	73723	7858503716390843	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ccm.c.obj	65ba442450a5d2a6
+44055	45509	7858503428859877	esp-idf/esp_ringbuf/CMakeFiles/__idf_esp_ringbuf.dir/ringbuf.c.obj	1f16b56ad9bbc055
+64153	64753	7858503629848181	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_drivers.c.obj	8866e514c24cae91
+44675	45809	7858503435075674	esp-idf/esp_timer/CMakeFiles/__idf_esp_timer.dir/src/esp_timer.c.obj	11dc702a9256bc2d
+78541	79007	7858503773895898	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/version_features.c.obj	ba38c9f5be70bec
+45372	45936	7858503442044358	esp-idf/esp_timer/CMakeFiles/__idf_esp_timer.dir/src/esp_timer_init.c.obj	9086b6da02a0090e
+96472	97520	7858503953186440	esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/handlers.c.obj	a08f9cac4a6129cb
+45493	46046	7858503443259124	esp-idf/esp_timer/CMakeFiles/__idf_esp_timer.dir/src/system_time.c.obj	a398c23893805308
+45823	46724	7858503446930035	esp-idf/cxx/CMakeFiles/__idf_cxx.dir/cxx_exception_stubs.cpp.obj	d62b73f67edfa8a6
+64420	65637	7858503632521840	esp-idf/hal/libhal.a	c6aff686179c9287
+45800	46785	7858503446323274	esp-idf/esp_timer/CMakeFiles/__idf_esp_timer.dir/src/esp_timer_impl_lac.c.obj	cf22f1dcf775cc5d
+90050	90689	7858503889051849	esp-idf/esp_eth/CMakeFiles/__idf_esp_eth.dir/src/phy/esp_eth_phy_ksz80xx.c.obj	d996b54eece079d
+45753	46821	7858503445955443	esp-idf/esp_driver_sdmmc/libesp_driver_sdmmc.a	b002353670bf90fd
+81416	82476	7858503812695869	esp-idf/mbedtls/x509_crt_bundle	329ebd91464776c1
+46048	46927	7858503448792628	esp-idf/cxx/CMakeFiles/__idf_cxx.dir/cxx_init.cpp.obj	64a946f2206b42ea
+42876	47312	7858503417169686	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_types.cpp.obj	6a0e1639636abeb2
+59008	59502	7858503578396013	esp-idf/hal/CMakeFiles/__idf_hal.dir/sdm_hal.c.obj	793d88e6bb746071
+205	461	7858632061298177	bootloader/bootloader.elf	790ccacce16e6920
+47931	48707	7858503467627663	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/syscalls.c.obj	d94f779d2fd8237c
+45948	47634	7858503447902848	esp-idf/cxx/CMakeFiles/__idf_cxx.dir/cxx_guards.cpp.obj	5b8060bbd40db908
+92450	93500	7858503912812349	esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_elf.c.obj	56dda227eb9ec5de
+95798	97072	7858503946313816	esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_hydrogen.c.obj	b7ed133a28449339
+42958	47656	7858503417900734	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_encrypted_partition.cpp.obj	3eef4ac3f21b5f1b
+72487	73119	7858503713205582	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/bignum_mod.c.obj	ecf35b920fcf4c6d
+54668	55085	7858503535003589	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/emac_periph.c.obj	4669a269658c7350
+42803	47838	7858503416354463	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_partition_manager.cpp.obj	504f5521db11773c
+47314	47848	7858503461472693	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/heap.c.obj	2a918c1c81df373b
+47185	47878	7858503460242842	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/abort.c.obj	506a65a9b20b80a5
+51711	52472	7858503505434981	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/regi2c_ctrl.c.obj	c2e1d33429df01c2
+47639	48185	7858503464790380	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/flockfile.c.obj	790646045bb1901a
+98272	98842	7858503971046158	esp-idf/esp_local_ctrl/libesp_local_ctrl.a	c3da898796543d8f
+56924	57612	7858503557571944	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_level/tag_log_level/linked_list/log_linked_list.c.obj	bed81bd21aa05440
+47739	48264	7858503465701872	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/random.c.obj	182f2f4f253ddec5
+47707	48334	7858503465486824	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/pthread.c.obj	ca1fffad1e9bd22
+62803	63543	7858503616342975	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/image_process.c.obj	36b859f3c4ee13e1
+50993	51857	7858503498259752	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/rtc_module.c.obj	a85ab2b6fcd8e0b1
+47850	48389	7858503466830134	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/reent_init.c.obj	214d3daa58708b43
+47671	48539	7858503465043441	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/locks.c.obj	bbd308aca67538cd
+48185	48776	7858503470158929	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/termios.c.obj	7da8f49121297dba
+48389	49010	7858503472204958	esp-idf/newlib/CMakeFiles/__idf_newlib.dir/scandir.c.obj	8bcaf62b2090c89f
+48732	49507	7858503475831988	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/heap_idf.c.obj	1c7b7957c0fadb50
+98792	99057	7858503976238756	esp-idf/espressif__led_strip/libespressif__led_strip.a	fa5997136b1bc0d5
+48791	49593	7858503476231899	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/port_common.c.obj	8e9bd35b19ad1dff
+74826	75459	7858503736568239	esp-idf/esp_app_format/libesp_app_format.a	ed22e539f8f880d1
+93470	94075	7858503923026208	esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/port/freertos/ffsystem.c.obj	2793ac1024d02c14
+55621	56378	7858503544536437	esp-idf/esp_timer/libesp_timer.a	22a440a1a43cc504
+51359	52852	7858503502053838	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_modes.c.obj	eb96cb281fb256a3
+48767	49604	7858503476011380	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/app_startup.c.obj	e5cae13e7c1d725f
+76510	77518	7858503753835220	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_cipher.c.obj	6c2800211611ae63
+48802	49782	7858503476570330	esp-idf/esp_driver_mcpwm/libesp_driver_mcpwm.a	5a8a07db3700f413
+49594	50072	7858503484262171	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/portable/xtensa/portasm.S.obj	a88d6853d97dc160
+86703	87437	7858503855343185	esp-idf/protobuf-c/libprotobuf-c.a	eccecedc1a0072fc
+49605	50082	7858503484372978	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/portable/xtensa/xtensa_init.c.obj	90ba6a632db003a7
+49356	50161	7858503482169290	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/event_groups.c.obj	840358d9d432f47
+49083	50622	7858503479895849	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/tasks.c.obj	1a3d4604bdfdc536
+50082	50736	7858503489152242	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/esp_additions/idf_additions_event_groups.c.obj	f006e6711a7408e2
+50191	50984	7858503490229354	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/esp_cpu_intr.c.obj	9343998fbadaf2a6
+50371	50993	7858503492032800	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_memory_utils.c.obj	8ccc119a467f1cba
+86965	87938	7858503857979593	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/transports/protocomm_console.c.obj	21699e929049ebf3
+50985	51517	7858503498170707	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/revision.c.obj	9303ebcb4c3e483f
+50893	51568	7858503497263008	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/mac_addr.c.obj	f4eaab78500f2ff6
+50817	51576	7858503496495856	esp-idf/esp_driver_pcnt/libesp_driver_pcnt.a	b8c9218a698b3af6
+51475	51867	7858503503077663	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_console.c.obj	79cb10ab931da2b4
+75459	76497	7858503742908929	esp-idf/mbedtls/mbedtls/library/libmbedtls.a	79f0402a17595286
+90698	91419	7858503895305445	esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_panel_io.c.obj	f80d5aaa2d93ba5b
+51731	52136	7858503505667598	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_gpio_reserve.c.obj	76fc061d2902db38
+51576	52616	7858503504078390	esp-idf/nvs_flash/libnvs_flash.a	96180eddbcbf9fb3
+51518	52630	7858503503503767	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_gpio.c.obj	c51b3d4758b703c7
+60854	61555	7858503596866526	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/crosscore_int.c.obj	d01e6f68015712fb
+52299	52990	7858503511400300	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/dma/gdma_link.c.obj	86f76e72a288c18d
+84875	85411	7858503837203661	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_lit.c.obj	8fa051632f02fcfe
+52472	53376	7858503513038853	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/spi_share_hw_ctrl.c.obj	98a9caa9b22a610
+52616	53512	7858503514477787	esp-idf/esp_event/libesp_event.a	877a643dd22dd47
+52852	53723	7858503516838322	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_wake_stub.c.obj	f273307e6c4f5ba
+52607	53530	7858503514387194	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/clk_utils.c.obj	73ca1eda189700ce
+60914	61754	7858503597464020	esp-idf/esp_security/libesp_security.a	26346281244e87a3
+52518	53552	7858503513503711	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/spi_bus_lock.c.obj	dc8a794b4dc659b2
+72249	73074	7858503710823512	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/base64.c.obj	e0e664e448978f97
+53451	54154	7858503523012278	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_init.c.obj	7de66af292999a8e
+53489	54387	7858503523367999	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_sleep.c.obj	5363b521d33c7132
+55090	55635	7858503539343408	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/timer_periph.c.obj	86756ea22766398f
+79122	79906	7858503779530904	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/bignum/esp_bignum.c.obj	985261dc32602fa7
+54287	54690	7858503531191289	esp-idf/soc/CMakeFiles/__idf_soc.dir/lldesc.c.obj	115fa54567395b53
+97731	98422	7858503965623949	esp-idf/espressif__led_strip/CMakeFiles/__idf_espressif__led_strip.dir/src/led_strip_spi_dev.c.obj	c50d96e75f2694bf
+54326	54779	7858503531588674	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/interrupts.c.obj	47de8792bc5dee96
+77425	78402	7858503762572709	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_rsa.c.obj	6d14204e5621e273
+54425	54902	7858503532568590	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/uart_periph.c.obj	a4fae33c90ba62a8
+54472	54948	7858503533047386	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dport_access.c.obj	54a44af9f0cd032d
+54823	55144	7858503536544806	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdm_periph.c.obj	5d3599ba0deb6a71
+64858	65696	7858503636903222	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/memspi_host_driver.c.obj	2830312619e4ed38
+54723	55210	7858503535558728	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/ledc_periph.c.obj	5c240bc7c138cda4
+75213	76140	7858503740468320	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/oid.c.obj	53de2981aecf8b38
+54780	55276	7858503536124556	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/pcnt_periph.c.obj	86e87cd157d91381
+66885	67716	7858503657174315	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/secure_boot.c.obj	f13c599d3374facf
+55276	55611	7858503541077818	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/touch_sensor_periph.c.obj	4eb569b1e68033a8
+54935	55621	7858503537677463	esp-idf/esp_driver_gptimer/libesp_driver_gptimer.a	a32ca1c6dc02b527
+55211	55642	7858503540415161	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdmmc_periph.c.obj	53894291196208fc
+69972	70582	7858503688170815	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_keys.c.obj	f4ac0e65195ee87f
+93544	94940	7858503923755634	esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat.c.obj	620dd38c7b935d99
+55167	55651	7858503540049814	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/mcpwm_periph.c.obj	481fa06913faaf35
+55508	55904	7858503543396491	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dac_periph.c.obj	acf5a806dba3da9c
+57007	57592	7858503558499225	esp-idf/hal/CMakeFiles/__idf_hal.dir/efuse_hal.c.obj	a44312af3eb81112
+55643	56472	7858503544754830	esp-idf/heap/CMakeFiles/__idf_heap.dir/heap_caps_base.c.obj	30f0ed85c8483520
+56305	56935	7858503551362593	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_timestamp_common.c.obj	49a896065192465e
+55721	56482	7858503545530104	esp-idf/heap/CMakeFiles/__idf_heap.dir/multi_heap.c.obj	31bee7dad25fd986
+55848	56490	7858503546791874	esp-idf/heap/CMakeFiles/__idf_heap.dir/port/memory_layout_utils.c.obj	4f55f53c367ece26
+55652	56619	7858503544841140	esp-idf/heap/CMakeFiles/__idf_heap.dir/heap_caps.c.obj	7e0ebc27929544d4
+73685	74370	7858503725174284	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ecdh.c.obj	904935628470cea5
+55767	56965	7858503545987612	esp-idf/heap/CMakeFiles/__idf_heap.dir/tlsf/tlsf.c.obj	8629c850743f478
+56619	57210	7858503554505576	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_level/tag_log_level/tag_log_level.c.obj	493433e402d400a3
+57154	57794	7858503559853697	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/efuse_hal.c.obj	ff1d44c935e20223
+57169	58002	7858503560011077	esp-idf/hal/CMakeFiles/__idf_hal.dir/wdt_hal_iram.c.obj	298ab4641cad6116
+57220	58024	7858503560527503	esp-idf/pthread/libpthread.a	3c07c2a04a926912
+61537	62812	7858503603699719	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/startup_funcs.c.obj	b59d7128daff0590
+88450	89232	7858503872812444	esp-idf/app_trace/CMakeFiles/__idf_app_trace.dir/app_trace_util.c.obj	df7a736378f9cb27
+98566	99000	7858503973971385	esp-idf/spiffs/libspiffs.a	d101c12039169973
+57699	58231	7858503565318613	esp-idf/hal/CMakeFiles/__idf_hal.dir/spi_flash_encrypt_hal_iram.c.obj	ea0b286afa7a1127
+62813	63732	7858503616468616	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/brownout.c.obj	9a998dabe4c7d4cf
+57603	58406	7858503564353889	esp-idf/hal/CMakeFiles/__idf_hal.dir/spi_flash_hal.c.obj	acb5b2327ad24395
+58003	58544	7858503568349676	esp-idf/hal/CMakeFiles/__idf_hal.dir/timer_hal.c.obj	59906c7a448952a2
+71134	72769	7858503699665216	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_crt.c.obj	362dbe7add69ffbb
+57882	58554	7858503567137382	esp-idf/hal/CMakeFiles/__idf_hal.dir/gpio_hal.c.obj	2c2acb7a5b8f68be
+88054	88772	7858503868990090	esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/WL_Ext_Safe.cpp.obj	94604f8a26aaef77
+57786	58627	7858503566188391	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/clk_tree_hal.c.obj	fd12dcba03f1e460
+88082	89059	7858503869173657	esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/WL_Flash.cpp.obj	e5740b1b5704be38
+57987	58784	7858503568187760	esp-idf/hal/CMakeFiles/__idf_hal.dir/rtc_io_hal.c.obj	1001b7771c460ee3
+58360	58955	7858503571923799	esp-idf/hal/CMakeFiles/__idf_hal.dir/ledc_hal_iram.c.obj	72892547dcc2dd58
+58406	58992	7858503572381888	esp-idf/hal/CMakeFiles/__idf_hal.dir/i2c_hal.c.obj	e5c2c9d6e8b35cc1
+74080	74723	7858503729124067	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/entropy_poll.c.obj	5d9b937bf9381aee
+58232	59019	7858503570643997	esp-idf/hal/CMakeFiles/__idf_hal.dir/ledc_hal.c.obj	599955adae7dbe0
+81133	81276	7858503799626879	esp-idf/mbedtls/mbedtls/3rdparty/p256-m/libp256m.a	77d6da88e2ee2a9
+58024	59027	7858503568565105	esp-idf/newlib/libnewlib.a	85581ebcb46a94a6
+58417	59042	7858503572494963	esp-idf/hal/CMakeFiles/__idf_hal.dir/i2c_hal_iram.c.obj	78264fa0bb26cea8
+94772	95744	7858503936139252	esp-idf/nvs_sec_provider/CMakeFiles/__idf_nvs_sec_provider.dir/nvs_sec_provider.c.obj	31a1b10beee001fb
+58536	59084	7858503573683137	esp-idf/hal/CMakeFiles/__idf_hal.dir/rmt_hal.c.obj	cd281b4ed700e9ab
+69400	69969	7858503682328318	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_debug_helpers_generated.c.obj	4733a9906ab84f70
+58554	59092	7858503573868641	esp-idf/hal/CMakeFiles/__idf_hal.dir/mcpwm_hal.c.obj	f492e6657ebbe9ed
+58629	59285	7858503574647522	esp-idf/hal/CMakeFiles/__idf_hal.dir/twai_hal.c.obj	1da1eed7f3b11be0
+58804	59424	7858503576371967	esp-idf/hal/CMakeFiles/__idf_hal.dir/twai_hal_iram.c.obj	f60297ea6b47f1ac
+59020	59603	7858503578518746	esp-idf/hal/CMakeFiles/__idf_hal.dir/sdmmc_hal.c.obj	3fceb74c0f4da94e
+68576	69399	7858503674091867	esp-idf/app_update/CMakeFiles/__idf_app_update.dir/esp_ota_ops.c.obj	f700262b223418b8
+84236	84950	7858503830678386	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_dbl.c.obj	26f5329944b391a8
+58965	59617	7858503578086492	esp-idf/hal/CMakeFiles/__idf_hal.dir/i2s_hal.c.obj	a0a7f55e6d2731bd
+59608	60100	7858503584401757	esp-idf/hal/CMakeFiles/__idf_hal.dir/brownout_hal.c.obj	5e7ccd24c794444b
+59043	59655	7858503578753911	esp-idf/hal/CMakeFiles/__idf_hal.dir/emac_hal.c.obj	8f5a98cb58ee44ea
+69038	69421	7858503678719018	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/debug.c.obj	77ecaa1396c2cfe8
+59084	59692	7858503579157203	esp-idf/hal/CMakeFiles/__idf_hal.dir/adc_hal_common.c.obj	801bb97bfa2d5e45
+59027	59812	7858503578599549	esp-idf/freertos/libfreertos.a	9147caa64089d575
+59102	59829	7858503579330626	esp-idf/hal/CMakeFiles/__idf_hal.dir/adc_hal.c.obj	abcf5a24bab4c91d
+59424	59940	7858503582568605	esp-idf/hal/CMakeFiles/__idf_hal.dir/sha_hal.c.obj	47dbf2283aea935f
+67125	68289	7858503659573343	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_utility.c.obj	10d435e4b1c6e9e8
+59502	59956	7858503583342345	esp-idf/hal/CMakeFiles/__idf_hal.dir/aes_hal.c.obj	845597b3785483bf
+59314	60031	7858503581479293	esp-idf/hal/CMakeFiles/__idf_hal.dir/mpi_hal.c.obj	3e23e0d4c0fb878c
+92387	93376	7858503912194409	esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_uart.c.obj	e3578440787ab346
+59625	60320	7858503584647947	esp-idf/hal/CMakeFiles/__idf_hal.dir/spi_hal.c.obj	fcb8e7e658ec5aa
+82476	82849	7858503816714147	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/x509_crt_bundle.S	e62743b5c64c7984
+84779	85284	7858503836112163	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_int.c.obj	dd38638197b3a641
+59830	60425	7858503586632481	esp-idf/hal/CMakeFiles/__idf_hal.dir/spi_slave_hal_iram.c.obj	733cfb783a8cc072
+59940	60502	7858503587728564	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/touch_sensor_hal.c.obj	3c9941de8144615c
+97531	98377	7858503963643601	esp-idf/espressif__led_strip/CMakeFiles/__idf_espressif__led_strip.dir/src/led_strip_rmt_dev.c.obj	e4c1c695b01aff48
+59956	60528	7858503587886189	esp-idf/hal/CMakeFiles/__idf_hal.dir/touch_sensor_hal.c.obj	9a89e7a0b8e42b8e
+59661	60611	7858503584934724	esp-idf/hal/CMakeFiles/__idf_hal.dir/spi_hal_iram.c.obj	7ee3bf8d0d190634
+61186	62133	7858503600178250	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/int_wdt.c.obj	4c8dab5dd10270e9
+60100	60622	7858503589330598	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_sys.c.obj	39c1c5bec9e67745
+60031	60783	7858503588626072	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/gpio_hal_workaround.c.obj	951ac10f4c62e6e6
+59814	60907	7858503586464171	esp-idf/esp_hw_support/libesp_hw_support.a	1c4b2ee6c079481a
+60308	60969	7858503591404292	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_print.c.obj	b6adf68a1e30c517
+63989	64967	7858503628513912	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/soc/esp32/system_internal.c.obj	8528844ad3c0923e
+60425	61106	7858503592583700	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_uart.c.obj	fa7665ab01793ffb
+60531	61185	7858503593638613	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_efuse.c.obj	7fe30642906d5fa9
+88156	89379	7858503869883953	esp-idf/json/CMakeFiles/__idf_json.dir/cJSON/cJSON.c.obj	855be7a3f36e40e1
+60622	61314	7858503594540734	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_longjmp.S.obj	dcd99745bf2a43a
+60503	61355	7858503593355901	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_spiflash.c.obj	c11d66bac38b7640
+62705	63402	7858503615359236	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/esp_system_chip.c.obj	2198717db54dce10
+61106	61901	7858503599376044	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/freertos_hooks.c.obj	cb6e8e00e900f418
+61717	62435	7858503605587441	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/stack_check.c.obj	91549a370bc6a3bd
+62436	63385	7858503613696649	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/panic_handler.c.obj	9d43a23b3d012518
+62019	62822	7858503608520513	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/xt_wdt.c.obj	7ad0c8008e6ea501
+60789	62832	7858503596205795	esp-idf/esp_common/CMakeFiles/__idf_esp_common.dir/src/esp_err_to_name.c.obj	b2242523c61cc07
+62175	63110	7858503610071766	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/cpu_start.c.obj	76ddde740f57bddc
+62121	63168	7858503609534224	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/task_wdt/task_wdt.c.obj	b5ce29049c46d7e2
+62837	63441	7858503616693230	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/esp_ipc_isr_port.c.obj	c109c92f74dba768
+89239	90362	7858503880706361	esp-idf/esp_eth/CMakeFiles/__idf_esp_eth.dir/src/phy/esp_eth_phy_802_3.c.obj	298ae0f32bb2df9f
+63111	63553	7858503619427806	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/esp_ipc_isr_routines.S.obj	ccbb77d4b2af5935
+77772	78537	7858503766101044	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/rsa_alt_helpers.c.obj	3a605cbd90bff12a
+85376	86008	7858503842082124	esp-idf/unity/CMakeFiles/__idf_unity.dir/unity_compat.c.obj	c42ed0df3306f3c9
+63385	63741	7858503622172566	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/panic_handler_asm.S.obj	52471fe475fea4c8
+63169	63951	7858503620010793	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/panic_arch.c.obj	4a2b2ad8a1c02695
+73366	73965	7858503721988546	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/des.c.obj	20d0b13f43ed6517
+63544	63984	7858503623763178	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/debug_helpers_asm.S.obj	803a08f6133263d4
+63403	64153	7858503622347016	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/expression_with_stack.c.obj	9d474d5c9eb8ac19
+63665	64187	7858503624972945	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/trax.c.obj	2d3c0be9af4b51a6
+63732	64195	7858503625632710	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/soc/esp32/highint_hdl.S.obj	512ad3ce9383ceda
+64144	64639	7858503629754387	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/flash_brownout_hook.c.obj	3f65137e9fdb1131
+63742	64719	7858503625751753	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/soc/esp32/clk.c.obj	2a6d06a517b738b8
+64197	64838	7858503630303146	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_issi.c.obj	a6beb867a8f150b2
+64350	64992	7858503631818764	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_mxic.c.obj	2da6c966fc712236
+349	415	7858599678865698	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+64188	65176	7858503630194307	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_generic.c.obj	d096053bba1389d5
+72798	73233	7858503716296979	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/camellia.c.obj	635f1c099e45d467
+73239	74080	7858503720734162	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/cmac.c.obj	564f43b0e395a39e
+64642	65243	7858503634835624	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_gd.c.obj	969124189898192a
+64661	65378	7858503634924075	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_winbond.c.obj	9d2ecddedd27e9bb
+83736	84604	7858503825675690	esp-idf/console/CMakeFiles/__idf_console.dir/commands.c.obj	31ce0e62aa80f528
+88368	89208	7858503872011304	esp-idf/app_trace/CMakeFiles/__idf_app_trace.dir/app_trace.c.obj	365640e37b41b67e
+64850	65454	7858503636815428	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_th.c.obj	da58b4ac02d6dc58
+65020	65975	7858503638510959	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/flash_mmap.c.obj	17c2fa0f45515dc6
+97072	97825	7858503959054222	esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/proto-c/wifi_ctrl.pb-c.c.obj	5394c5df770817c6
+65493	66521	7858503643798163	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_os_func_app.c.obj	497bafb16191f683
+76140	76718	7858503749719342	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/platform.c.obj	173daafb45627d71
+66132	66873	7858503649686435	esp-idf/esp_mm/CMakeFiles/__idf_esp_mm.dir/heap_align_hw.c.obj	88c28fd81b6e3910
+80014	80607	7858503788466005	esp-idf/mbedtls/mbedtls/3rdparty/everest/CMakeFiles/everest.dir/library/everest.c.obj	e21fc605a99bc4f4
+65987	67014	7858503648323314	esp-idf/esp_mm/CMakeFiles/__idf_esp_mm.dir/esp_cache.c.obj	788eeccf623b8f9d
+66424	67051	7858503652561589	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_mem.c.obj	7d62626d865083fd
+67054	67915	7858503658863679	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash.c.obj	e705a8b3345b3df0
+87226	88076	7858503860585170	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/security/security0.c.obj	2c7ae98d5373efa2
+66250	67093	7858503650815318	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common.c.obj	d7faaa9c17b7ef79
+66521	67125	7858503653530568	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random.c.obj	3479f761c641bd92
+70040	70619	7858503688717720	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_client.c.obj	468b62dc50e7a017
+96020	97307	7858503948872806	esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/esp_spiffs.c.obj	f60a02e383e704de
+66627	67260	7858503654596569	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_efuse.c.obj	d3cbb4e03b3e6821
+66742	67489	7858503655735843	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_encrypt.c.obj	d4cab2247aad9b03
+66613	67523	7858503654462525	esp-idf/esp_common/libesp_common.a	804f531cdd05261b
+67135	67759	7858503659678260	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_partitions.c.obj	8a41276e8a987166
+67020	67820	7858503658634756	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random_esp32.c.obj	9f2343aa53cfdf56
+67116	68029	7858503659493052	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash_config_esp32.c.obj	cd3bfeeb31a8c6e8
+67716	68368	7858503665482362	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32/secure_boot_secure_features.c.obj	cae760cd79ddb83b
+70582	71638	7858503694149720	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/net_sockets.c.obj	78f250bdac21b1c3
+76705	77446	7858503755423795	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_driver_wrappers_no_static.c.obj	836f5af639cf079a
+67260	68503	7858503660921807	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp_image_format.c.obj	5d7daaf93834c834
+205	461	7858632061298177	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+67523	68518	7858503663554480	esp-idf/esp_system/libesp_system.a	ac36617c5a17f08e
+67821	68576	7858503666535083	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_fields.c.obj	f97b4ec29c87462b
+68031	68677	7858503668622859	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_fields.c.obj	916f6d407ef505d5
+67916	68861	7858503667477125	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_api.c.obj	72757740144a1e77
+68439	69028	7858503672716905	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/efuse_controller/keys/without_key_purposes/three_key_blocks/esp_efuse_api_key.c.obj	25ffcec01d6f556d
+68600	69109	7858503674318155	esp-idf/app_update/CMakeFiles/__idf_app_update.dir/esp_ota_app_desc.c.obj	84a02379472bd06b
+91124	92163	7858503899562480	esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/i2c/esp_lcd_panel_io_i2c_v1.c.obj	183d2d72a9717836
+68508	69141	7858503673393410	esp-idf/esp_partition/CMakeFiles/__idf_esp_partition.dir/partition_target.c.obj	770fde4deca72e57
+68455	69161	7858503672880706	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_startup.c.obj	38831411ace42640
+72069	73093	7858503709012854	esp-idf/esp_partition/libesp_partition.a	29f8a6e66f13c21b
+68486	69176	7858503673212493	esp-idf/esp_partition/CMakeFiles/__idf_esp_partition.dir/partition.c.obj	e6e6180361600aa8
+68677	69207	7858503675120834	esp-idf/esp_bootloader_format/CMakeFiles/__idf_esp_bootloader_format.dir/esp_bootloader_desc.c.obj	9a1ca44f5fdb68f2
+68519	69346	7858503673520690	esp-idf/spi_flash/libspi_flash.a	ccac9215eaca9669
+73900	75203	7858503727326517	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ecp.c.obj	68e208d89c6b15e6
+68877	69568	7858503677089784	esp-idf/esp_app_format/CMakeFiles/__idf_esp_app_format.dir/esp_app_desc.c.obj	413f8f603f4f8d69
+74779	75799	7858503736111714	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/md.c.obj	2c299145da47fe57
+69125	69589	7858503679654737	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/mps_reader.c.obj	e785c161d983f99d
+69150	69673	7858503679858410	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/mps_trace.c.obj	8794b56369f3218
+69189	69942	7858503680210132	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_ciphersuites.c.obj	8601ecab3c21e745
+9309	9682	7858599772060548	.bin_timestamp	5d631a1114e6c72c
+69167	69994	7858503679993768	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_cache.c.obj	6eb1527e659c8a67
+76154	76786	7858503749869593	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/platform_util.c.obj	6facdda653bd2f72
+69349	70202	7858503681814052	esp-idf/esp_mm/libesp_mm.a	1c6ffd9ca2e361e0
+76094	76962	7858503749260337	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pkwrite.c.obj	481d8fc63e35f8bd
+69220	70234	7858503680524305	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_client.c.obj	d877d2e1572f432b
+69436	70595	7858503682690890	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_msg.c.obj	81200ea06c12440f
+70258	70907	7858503691221199	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_generic.c.obj	7de8574f58e0d5f5
+70391	71094	7858503692230588	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/mbedtls_debug.c.obj	cec3d9034e17cffc
+69953	71168	7858503687923166	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls12_server.c.obj	b28a1d15c5a9e6a
+70597	71559	7858503694300577	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/pkcs7.c.obj	7ecf4a2b2b3f7c2d
+70871	71676	7858503697147861	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_create.c.obj	2326803df9cec853
+70932	71806	7858503697678579	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_crl.c.obj	594c97581df44704
+71154	72022	7858503699906023	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_csr.c.obj	a2f0c7b7df2faf37
+71192	72069	7858503700247746	esp-idf/efuse/libefuse.a	2e07ac426312365a
+71568	72407	7858503704009031	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509write_csr.c.obj	154f31fe80755d19
+71639	72487	7858503704733845	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/aes.c.obj	d6c63886e04ed830
+71768	72497	7858503705997276	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/aesce.c.obj	94c270a69e55873a
+71948	72699	7858503707802502	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/asn1parse.c.obj	a67674e1172fb5c9
+72040	72816	7858503708725759	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/asn1write.c.obj	ff5d9588dc915c44
+72723	73221	7858503715693567	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/block_cipher.c.obj	97a280229a216e
+72410	73377	7858503712428531	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/bignum_core.c.obj	a0fae9a1f7d29103
+91254	92387	7858503900853792	esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/spi/esp_lcd_panel_io_spi.c.obj	c3bd6eb76d120240
+73106	73988	7858503719385690	esp-idf/app_update/libapp_update.a	656f518f1b75d1e7
+73077	74065	7858503719174631	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/cipher.c.obj	1abd0df172aab32e
+74227	75211	7858503730587266	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/error.c.obj	fec1338d85abb363
+73294	74226	7858503721271317	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ctr_drbg.c.obj	f36e2dddb374c03a
+73841	74334	7858503726736596	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ecjpake.c.obj	f760ef78dd794a5d
+74065	74779	7858503728980376	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/entropy.c.obj	99cd0a442e8c894c
+73988	74826	7858503728204519	esp-idf/esp_bootloader_format/libesp_bootloader_format.a	435a5f4b36efb360
+74383	74956	7858503732159024	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/hkdf.c.obj	ac392ebdb084847b
+74507	75287	7858503733400813	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/hmac_drbg.c.obj	e3482080b6fb6d30
+74646	75318	7858503734792375	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/lmots.c.obj	e221a11ff654376b
+76790	77644	7858503756258404	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_ffdh.c.obj	44b8a6972d759ec3
+74724	75443	7858503735566786	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/lms.c.obj	f964ba0b504b53cd
+82890	83406	7858503817222481	esp-idf/esp_driver_gpio/CMakeFiles/__idf_esp_driver_gpio.dir/src/gpio_glitch_filter_ops.c.obj	3e03eb904b630091
+75081	75527	7858503739122923	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/memory_buffer_alloc.c.obj	31960f2a6cc00d40
+74956	75566	7858503737889323	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/md5.c.obj	56acdcfd841f81e4
+84169	84902	7858503830018842	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_date.c.obj	3389a6a7f13b1e34
+75203	75859	7858503740346962	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/nist_kw.c.obj	1d558332d70cd6d3
+75332	76081	7858503741646809	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pem.c.obj	4a9202887fa4cf40
+75301	76154	7858503741408442	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/padlock.c.obj	23a96423a47d3d97
+75451	76225	7858503742828679	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pk_ecc.c.obj	2753ddcf9597af7d
+75359	76257	7858503741920442	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pk.c.obj	bafc4dd8445f1397
+75815	76573	7858503746735160	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pkcs5.c.obj	9ae8cbd50747ee42
+75527	76702	7858503743584191	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pk_wrap.c.obj	88167830034e3f11
+76225	76855	7858503750577619	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/poly1305.c.obj	62dc83a29d879b40
+76364	77420	7858503751965271	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_aead.c.obj	36df907c7c228443
+90932	91753	7858503897639924	esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_panel_ssd1306.c.obj	8ac0e65c134095f1
+76592	77494	7858503754231103	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_client.c.obj	84abed389ca47498
+76725	77624	7858503755659310	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_ecp.c.obj	2b9c156725b90e87
+76994	77743	7858503758265469	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_pake.c.obj	ade98ee2d40659d4
+88772	89538	7858503876039921	esp-idf/unity/libunity.a	29cca0984055bd1f
+77486	77932	7858503763183531	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_se.c.obj	efd9b44f4089322
+77654	78160	7858503764869723	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ripemd160.c.obj	dc58a3dabbe2002e
+77526	78387	7858503763572875	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_storage.c.obj	95890e3afae3564a
+77644	78434	7858503764776719	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_util.c.obj	eb8aa3a971f76387
+76258	78568	7858503750899995	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto.c.obj	1ab492a4b060c35
+77951	78710	7858503767825093	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/sha1.c.obj	1cee5a0a4991f8a
+84604	85148	7858503834357264	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_file.c.obj	43ea5c25c6d6820a
+78442	78967	7858503772739084	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/timing.c.obj	7efe7c6d05ed2326
+78392	79017	7858503772259917	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/sha3.c.obj	fb177cdc58aa4f39
+78417	79025	7858503772569378	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/threading.c.obj	9a30e55e432aa6fa
+78967	79560	7858503777998493	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/aes/esp_aes_xts.c.obj	2079eb55ba79a0b0
+79025	79772	7858503778567517	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/sha/esp_sha.c.obj	53e3cc8a8cb2a9df
+79157	79861	7858503779884409	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/bignum/bignum_alt.c.obj	90203f45a3c840f5
+79017	80013	7858503778496293	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/aes/block/esp_aes.c.obj	f3049d29d420a764
+79576	80450	7858503784088117	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Esp32_Idf/Espressif/frameworks/esp-idf-v5.4.1/components/mbedtls/port/sha/parallel_engine/esp_sha512.c.obj	1087c168157c4bcc
+79773	80472	7858503786050882	esp-idf/mbedtls/mbedtls/library/libmbedx509.a	af7703dd75acdb7e
+79906	80486	7858503787385919	esp-idf/mbedtls/mbedtls/3rdparty/p256-m/CMakeFiles/p256m.dir/p256-m/p256-m.c.obj	dbbe3cc78cbe82c6
+80205	80514	7858503790592848	esp-idf/mbedtls/mbedtls/3rdparty/everest/CMakeFiles/everest.dir/library/Hacl_Curve25519_joined.c.obj	5fd03608beac9a05
+80526	80647	7858503794674899	bootloader-prefix/src/bootloader-stamp/bootloader-download	41ce19ba7f273f2b
+80648	80762	7858503795795210	bootloader-prefix/src/bootloader-stamp/bootloader-update	ae83a6cad6306134
+81416	82476	7858503812695869	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/mbedtls/x509_crt_bundle	329ebd91464776c1
+82476	82849	7858503816714147	x509_crt_bundle.S	e62743b5c64c7984
+82904	83333	7858503817362686	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/eri.c.obj	f57c945be5c0c04e
+82861	83493	7858503816939346	esp-idf/esp_pm/CMakeFiles/__idf_esp_pm.dir/pm_locks.c.obj	d993ee144d8c769b
+83218	83735	7858503820513264	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xt_trax.c.obj	745ee186998f331b
+92632	93470	7858503914879092	esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_binary.c.obj	27e423e0ccab3659
+83334	83744	7858503821653279	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xtensa_context.S.obj	2974eefe03d4dc16
+82876	83822	7858503817065369	esp-idf/esp_pm/CMakeFiles/__idf_esp_pm.dir/pm_impl.c.obj	d9f1205116a03366
+83500	84125	7858503823339362	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xtensa_vectors.S.obj	4ed746affe7c0f2b
+85682	86490	7858503845138479	esp-idf/xtensa/libxtensa.a	9886e5aa8a46db92
+83417	84158	7858503822495487	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xtensa_intr.c.obj	74620ede9229250
+82883	84235	7858503817151430	esp-idf/esp_driver_gpio/CMakeFiles/__idf_esp_driver_gpio.dir/src/gpio.c.obj	ea62d28b44c853d3
+83744	84442	7858503825770569	esp-idf/console/CMakeFiles/__idf_console.dir/esp_console_common.c.obj	a83b9ef50aa900c2
+84142	84751	7858503829737981	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_cmd.c.obj	e5a6e04a5765b29e
+527	8473	7858599759787577	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+83943	84870	7858503827756083	esp-idf/console/CMakeFiles/__idf_console.dir/esp_console_repl_chip.c.obj	354eb00f6dfdc620
+84308	85083	7858503831394689	esp-idf/esp_pm/libesp_pm.a	c2e6efa3669d2080
+84769	85291	7858503836008716	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_hashtable.c.obj	731819fb3947af8f
+84903	85376	7858503837357554	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_rem.c.obj	72374ea873dc93f1
+85083	85682	7858503839150931	esp-idf/esp_driver_gpio/libesp_driver_gpio.a	2a0bfa42bc30f54a
+84951	85711	7858503837835522	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_rex.c.obj	a880d9c7823a65f9
+93988	94971	7858503928236182	esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat_spiflash.c.obj	294e24e6435bc34b
+85148	85773	7858503839791757	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_utils.c.obj	7bcad1a8d07e7841
+85138	85792	7858503839701271	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/arg_str.c.obj	80d742d0c906d499
+85157	85903	7858503839892930	esp-idf/console/CMakeFiles/__idf_console.dir/argtable3/argtable3.c.obj	b964018cf5739a15
+85413	86045	7858503842469832	esp-idf/unity/CMakeFiles/__idf_unity.dir/unity_runner.c.obj	7f25d51f6c7ab455
+85711	86518	7858503845468214	esp-idf/unity/CMakeFiles/__idf_unity.dir/unity_utils_freertos.c.obj	2c85408ea482b322
+86008	86677	7858503848413908	esp-idf/unity/CMakeFiles/__idf_unity.dir/port/esp/unity_utils_memory_esp.c.obj	9ba43c0d35c67b25
+86444	86950	7858503852768764	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/proto-c/constants.pb-c.c.obj	f6b6862f2508cd2c
+86048	87239	7858503848805414	esp-idf/esp_https_server/CMakeFiles/__idf_esp_https_server.dir/src/https_server.c.obj	62c0e1f575f702e1
+86518	87258	7858503853508456	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/proto-c/sec1.pb-c.c.obj	fbf0f5eee9298262
+86678	87308	7858503855134471	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/proto-c/session.pb-c.c.obj	6957743503289055
+86656	87356	7858503854873937	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/proto-c/sec2.pb-c.c.obj	6b6c2b008005a32c
+86490	87383	7858503853228587	esp-idf/console/libconsole.a	24ebc0567a2ed68a
+87092	88029	7858503859235567	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/transports/protocomm_httpd.c.obj	e53056cc3f51049e
+87438	88107	7858503862698585	esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/SPI_Flash.cpp.obj	9cd0acc9398f1215
+87258	88449	7858503860907771	esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/security/security2.c.obj	fee02bf9495f3641
+88107	88844	7858503869397772	esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/wear_levelling.cpp.obj	9e43ed53f058aa77
+88327	89194	7858503871593578	esp-idf/json/CMakeFiles/__idf_json.dir/cJSON/cJSON_Utils.c.obj	3a97e1d25ab72877
+88477	89249	7858503873102274	esp-idf/app_trace/CMakeFiles/__idf_app_trace.dir/host_file_io.c.obj	a1659e9ed5de54af
+88860	89484	7858503877309333	esp-idf/cmock/CMakeFiles/__idf_cmock.dir/CMock/src/cmock.c.obj	f1c15bed64fd9b4
+89060	89558	7858503878916458	esp-idf/esp_driver_cam/CMakeFiles/__idf_esp_driver_cam.dir/esp_cam_ctlr.c.obj	929a8832f02f8795
+89200	89905	7858503880327514	esp-idf/esp_driver_cam/CMakeFiles/__idf_esp_driver_cam.dir/dvp_share_ctrl.c.obj	f6fa8a11085fc0f8
+89402	90048	7858503882375177	esp-idf/esp_eth/CMakeFiles/__idf_esp_eth.dir/src/mac/esp_eth_mac_esp_dma.c.obj	bce6df024eb2f1ae
+89218	90239	7858503880558331	esp-idf/esp_eth/CMakeFiles/__idf_esp_eth.dir/src/esp_eth.c.obj	94703fedf7dd8d4f
+89492	90272	7858503883242976	esp-idf/esp_eth/CMakeFiles/__idf_esp_eth.dir/src/mac/esp_eth_mac_esp_gpio.c.obj	508df72143ceb835
+89383	90519	7858503882230771	esp-idf/esp_eth/CMakeFiles/__idf_esp_eth.dir/src/mac/esp_eth_mac_esp.c.obj	45af5ef8949cfdb
+90240	90928	7858503890714734	esp-idf/esp_hid/CMakeFiles/__idf_esp_hid.dir/src/esp_hidd.c.obj	1070f5fd677889e2
+90110	90986	7858503889494236	esp-idf/esp_eth/CMakeFiles/__idf_esp_eth.dir/src/phy/esp_eth_phy_lan87xx.c.obj	2539df33d87c642
+90205	91018	7858503890481873	esp-idf/esp_eth/CMakeFiles/__idf_esp_eth.dir/src/phy/esp_eth_phy_rtl8201.c.obj	66e8536a85066030
+90383	91124	7858503892165151	esp-idf/esp_hid/CMakeFiles/__idf_esp_hid.dir/src/esp_hid_common.c.obj	a58ffbe460143e9d
+90520	91254	7858503893527181	esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_common.c.obj	cd1abe74c7766d92
+90986	91841	7858503898172042	esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_panel_st7789.c.obj	7df729c7e7946095
+91190	92271	7858503900222607	esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/i2c/esp_lcd_panel_io_i2c_v2.c.obj	cf3670ed1ea0382c
+91431	92351	7858503902699478	esp-idf/protocomm/libprotocomm.a	5f6de26c5df9c530
+91265	92617	7858503900977253	esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/i80/esp_lcd_panel_io_i2s.c.obj	364a76ec6dc1cf68
+91767	92767	7858503905991152	esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/src/esp_local_ctrl_handler.c.obj	e0dc193f1d6ede13
+91849	92775	7858503906865540	esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/src/esp_local_ctrl_transport_httpd.c.obj	336aaa0b891af4a8
+92351	93300	7858503911840179	esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_flash.c.obj	878da5d487f03c3f
+92836	93543	7858503916678800	esp-idf/wear_levelling/libwear_levelling.a	5479724970e84b5c
+92776	93643	7858503916085419	esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/port/xtensa/core_dump_port.c.obj	5621a350dbccf7ca
+93165	93976	7858503919974682	esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_rawflash.c.obj	54b1cbcb260322ec
+93644	94767	7858503924761930	esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat_sdmmc.c.obj	8218f1b6d3c6afeb
+93309	94903	7858503921507778	esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/src/ff.c.obj	23726925b750fdb8
+94036	94991	7858503928680935	esp-idf/json/libjson.a	ef5d76c5c266df87
+94156	95043	7858503929869712	esp-idf/mqtt/CMakeFiles/__idf_mqtt.dir/esp-mqtt/lib/mqtt_outbox.c.obj	f8d8d77976731d55
+94239	95096	7858503930717003	esp-idf/mqtt/CMakeFiles/__idf_mqtt.dir/esp-mqtt/lib/platform_esp32_idf.c.obj	a9ac365bc2ffe0e4
+94973	95602	7858503938169249	esp-idf/perfmon/CMakeFiles/__idf_perfmon.dir/xtensa_perfmon_masks.c.obj	14440e4b412fe8de
+94922	95867	7858503937525970	esp-idf/perfmon/CMakeFiles/__idf_perfmon.dir/xtensa_perfmon_access.c.obj	2345797dcf159932
+95130	96018	7858503939638249	esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_cache.c.obj	4ea1af44e3372c28
+94991	96251	7858503938236867	esp-idf/rt/CMakeFiles/__idf_rt.dir/FreeRTOS_POSIX_mqueue.c.obj	c4609a684ff6fb34
+98170	98704	7858503970020149	esp-idf/esp_lcd/libesp_lcd.a	d1dd741b6403cbfb
+94076	96356	7858503929071690	esp-idf/mqtt/CMakeFiles/__idf_mqtt.dir/esp-mqtt/mqtt_client.c.obj	9c73ff8863ed9a5b
+95744	96459	7858503945759477	esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_gc.c.obj	5aca3edd34b4c7f5
+95626	96722	7858503944896332	esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_check.c.obj	3e9b1c35d2e6a131
+96192	97015	7858503950328988	esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/wifi_config.c.obj	99c53fd03bce330f
+96227	97238	7858503950710128	esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/wifi_scan.c.obj	fff4eaf721d95e97
+96744	97738	7858503955785770	esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/scheme_console.c.obj	4df9de195e95b17c
+96356	97794	7858503951886056	esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/manager.c.obj	8923487d30b50f4
+97256	97884	7858503960874523	esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/proto-c/wifi_constants.pb-c.c.obj	2e9c9d2374fc3e11
+416	517	7858599680443496	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+97286	98170	7858503961252823	esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/scheme_softap.c.obj	a1f23b6c90000c9a
+97672	98272	7858503965038715	esp-idf/espressif__led_strip/CMakeFiles/__idf_espressif__led_strip.dir/src/led_strip_rmt_encoder.c.obj	a4b696e1c92c27df
+97826	98336	7858503966576634	esp-idf/esp_driver_cam/libesp_driver_cam.a	d2676b1d1cf63dc8
+98090	98565	7858503969213061	esp-idf/esp_hid/libesp_hid.a	7d3449c777da5619
+98378	98792	7858503972140281	esp-idf/nvs_sec_provider/libnvs_sec_provider.a	3d8743c6ffddfb40
+98315	98855	7858503971478655	esp-idf/fatfs/libfatfs.a	88d058894a865aac
+98337	98856	7858503971689197	esp-idf/mqtt/libmqtt.a	43a52268994d96c4
+98434	98912	7858503972668710	esp-idf/rt/librt.a	479fe9ac5885f6d8
+98422	98922	7858503972531602	esp-idf/perfmon/libperfmon.a	caeb9c556fe4d15c
+80883	104733	7858504035536292	bootloader-prefix/src/bootloader-stamp/bootloader-configure	109358d54d3ab039
+205	461	7858632061298177	bootloader/bootloader.bin	790ccacce16e6920
+205	461	7858632061298177	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+205	461	7858632061298177	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+205	461	7858632061298177	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+416	517	7858599680443496	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+134	403	7858599676717516	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	47d310b164c40881
+527	8473	7858599759787577	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+9309	9682	7858599772060548	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+9682	9787	7858599772156793	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+9682	9787	7858599772156793	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+74	14178	7858632739740801	build.ninja	d8a0f338f58591d
+145	368	7858594419803399	esp-idf/motor_control/CMakeFiles/__idf_motor_control.dir/motor_control.c.obj	8fc79054968b79c3
+369	552	7858594421999756	esp-idf/motor_control/libmotor_control.a	efa7e4ffa3d821bc
+80	14275	7858632739740801	build.ninja	d8a0f338f58591d
+227	476	7858632743128065	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+227	476	7858632743128065	bootloader/bootloader.elf	790ccacce16e6920
+227	476	7858632743128065	bootloader/bootloader.bin	790ccacce16e6920
+227	476	7858632743128065	bootloader/bootloader.map	790ccacce16e6920
+227	476	7858632743128065	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+227	476	7858632743128065	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+227	476	7858632743128065	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+227	476	7858632743128065	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+476	518	7858632745614333	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+476	518	7858632745614333	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+518	607	7858632746849052	CMakeFiles/bootloader-complete	139317203cb1fa15
+518	607	7858632746849052	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+518	607	7858632746849052	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+518	607	7858632746849052	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+447	819	7858633944942703	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+447	819	7858633944942703	bootloader/bootloader.elf	790ccacce16e6920
+447	819	7858633944942703	bootloader/bootloader.bin	790ccacce16e6920
+447	819	7858633944942703	bootloader/bootloader.map	790ccacce16e6920
+447	819	7858633944942703	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+447	819	7858633944942703	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+447	819	7858633944942703	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+447	819	7858633944942703	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+819	880	7858633948639459	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+819	880	7858633948639459	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+880	1022	7858633950579889	CMakeFiles/bootloader-complete	139317203cb1fa15
+880	1022	7858633950579889	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+880	1022	7858633950579889	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+880	1022	7858633950579889	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+322	617	7858638142542035	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+322	617	7858638142542035	bootloader/bootloader.elf	790ccacce16e6920
+322	617	7858638142542035	bootloader/bootloader.bin	790ccacce16e6920
+322	617	7858638142542035	bootloader/bootloader.map	790ccacce16e6920
+322	617	7858638142542035	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+322	617	7858638142542035	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+322	617	7858638142542035	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+322	617	7858638142542035	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+619	762	7858638145540913	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+619	762	7858638145540913	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+246	500	7858638911315703	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+246	500	7858638911315703	bootloader/bootloader.elf	790ccacce16e6920
+246	500	7858638911315703	bootloader/bootloader.bin	790ccacce16e6920
+246	500	7858638911315703	bootloader/bootloader.map	790ccacce16e6920
+246	500	7858638911315703	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+246	500	7858638911315703	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+246	500	7858638911315703	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+246	500	7858638911315703	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+500	565	7858638913858385	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+500	565	7858638913858385	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+565	691	7858638915645202	CMakeFiles/bootloader-complete	139317203cb1fa15
+565	691	7858638915645202	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+565	691	7858638915645202	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+565	691	7858638915645202	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+283	534	7858640142639518	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+283	534	7858640142639518	bootloader/bootloader.elf	790ccacce16e6920
+283	534	7858640142639518	bootloader/bootloader.bin	790ccacce16e6920
+283	534	7858640142639518	bootloader/bootloader.map	790ccacce16e6920
+283	534	7858640142639518	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+283	534	7858640142639518	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+283	534	7858640142639518	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+283	534	7858640142639518	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+534	682	7858640145156771	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+534	682	7858640145156771	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+682	779	7858640147548696	CMakeFiles/bootloader-complete	139317203cb1fa15
+682	779	7858640147548696	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+682	779	7858640147548696	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+682	779	7858640147548696	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+275	1229	7858640142564937	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+1230	1545	7858640152050406	esp-idf/main/libmain.a	daf4f74c5db3442f
+1545	10280	7858640242271174	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+1545	10280	7858640242271174	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+10280	11378	7858640242620094	grua_poste_mecanica.elf	2fa9a5f92ba3863
+11379	11784	7858640257578944	.bin_timestamp	5d631a1114e6c72c
+11379	11784	7858640257578944	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+11785	11909	7858640257649278	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+11785	11909	7858640257649278	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+160	390	7858641203055943	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+160	390	7858641203055943	bootloader/bootloader.elf	790ccacce16e6920
+160	390	7858641203055943	bootloader/bootloader.bin	790ccacce16e6920
+160	390	7858641203055943	bootloader/bootloader.map	790ccacce16e6920
+160	390	7858641203055943	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+160	390	7858641203055943	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+160	390	7858641203055943	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+160	390	7858641203055943	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+390	448	7858641205390358	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+390	448	7858641205390358	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+147	384	7858641859468792	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+147	384	7858641859468792	bootloader/bootloader.elf	790ccacce16e6920
+147	384	7858641859468792	bootloader/bootloader.bin	790ccacce16e6920
+147	384	7858641859468792	bootloader/bootloader.map	790ccacce16e6920
+147	384	7858641859468792	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+147	384	7858641859468792	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+147	384	7858641859468792	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+147	384	7858641859468792	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+384	430	7858641861802391	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+384	430	7858641861802391	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+140	517	7858641859365348	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+430	530	7858641863206419	CMakeFiles/bootloader-complete	139317203cb1fa15
+430	530	7858641863206419	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+430	530	7858641863206419	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+430	530	7858641863206419	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+518	643	7858641863163991	esp-idf/main/libmain.a	daf4f74c5db3442f
+643	9008	7858641947735123	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+643	9008	7858641947735123	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+9008	10347	7858641948034541	grua_poste_mecanica.elf	2fa9a5f92ba3863
+10347	10771	7858641965637167	.bin_timestamp	5d631a1114e6c72c
+10347	10771	7858641965637167	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+10771	10885	7858641965706099	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+10771	10885	7858641965706099	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+154	369	7858642384124254	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+154	369	7858642384124254	bootloader/bootloader.elf	790ccacce16e6920
+154	369	7858642384124254	bootloader/bootloader.bin	790ccacce16e6920
+154	369	7858642384124254	bootloader/bootloader.map	790ccacce16e6920
+154	369	7858642384124254	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+154	369	7858642384124254	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+154	369	7858642384124254	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+154	369	7858642384124254	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+370	440	7858642386302199	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+370	440	7858642386302199	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+148	508	7858642384034192	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+463	600	7858642388539664	CMakeFiles/bootloader-complete	139317203cb1fa15
+463	600	7858642388539664	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+463	600	7858642388539664	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+463	600	7858642388539664	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+509	629	7858642387699002	esp-idf/main/libmain.a	daf4f74c5db3442f
+629	8517	7858642467433490	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+629	8517	7858642467433490	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+8517	9357	7858642467760415	grua_poste_mecanica.elf	2fa9a5f92ba3863
+9358	9727	7858642479813976	.bin_timestamp	5d631a1114e6c72c
+9358	9727	7858642479813976	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+9727	9834	7858642479876787	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+9727	9834	7858642479876787	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+331	791	7858711760634078	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+331	791	7858711760634078	bootloader/bootloader.elf	790ccacce16e6920
+331	791	7858711760634078	bootloader/bootloader.bin	790ccacce16e6920
+331	791	7858711760634078	bootloader/bootloader.map	790ccacce16e6920
+331	791	7858711760634078	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+331	791	7858711760634078	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+331	791	7858711760634078	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+331	791	7858711760634078	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+791	869	7858711765192567	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+791	869	7858711765192567	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+869	1038	7858711767593398	CMakeFiles/bootloader-complete	139317203cb1fa15
+869	1038	7858711767593398	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+869	1038	7858711767593398	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+869	1038	7858711767593398	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+208	581	7858712040173071	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+208	581	7858712040173071	bootloader/bootloader.elf	790ccacce16e6920
+208	581	7858712040173071	bootloader/bootloader.bin	790ccacce16e6920
+208	581	7858712040173071	bootloader/bootloader.map	790ccacce16e6920
+208	581	7858712040173071	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+208	581	7858712040173071	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+208	581	7858712040173071	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+208	581	7858712040173071	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+189	580	7858714173173226	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+189	580	7858714173173226	bootloader/bootloader.elf	790ccacce16e6920
+189	580	7858714173173226	bootloader/bootloader.bin	790ccacce16e6920
+189	580	7858714173173226	bootloader/bootloader.map	790ccacce16e6920
+189	580	7858714173173226	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+189	580	7858714173173226	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+189	580	7858714173173226	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+189	580	7858714173173226	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+580	686	7858714177062402	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+580	686	7858714177062402	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+688	862	7858714179807107	CMakeFiles/bootloader-complete	139317203cb1fa15
+688	862	7858714179807107	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+688	862	7858714179807107	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+688	862	7858714179807107	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+174	1353	7858714173009217	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+1355	2007	7858714184818393	esp-idf/main/libmain.a	daf4f74c5db3442f
+2007	21562	7858714386358975	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+2007	21562	7858714386358975	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+298	739	7858716561706830	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+298	739	7858716561706830	bootloader/bootloader.elf	790ccacce16e6920
+298	739	7858716561706830	bootloader/bootloader.bin	790ccacce16e6920
+298	739	7858716561706830	bootloader/bootloader.map	790ccacce16e6920
+298	739	7858716561706830	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+298	739	7858716561706830	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+298	739	7858716561706830	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+298	739	7858716561706830	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+739	827	7858716566092892	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+739	827	7858716566092892	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+206	560	7858719574954192	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+206	560	7858719574954192	bootloader/bootloader.elf	790ccacce16e6920
+206	560	7858719574954192	bootloader/bootloader.bin	790ccacce16e6920
+206	560	7858719574954192	bootloader/bootloader.map	790ccacce16e6920
+206	560	7858719574954192	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+206	560	7858719574954192	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+206	560	7858719574954192	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+206	560	7858719574954192	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+561	636	7858719578559529	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+561	636	7858719578559529	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+191	742	7858719574871559	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+636	804	7858719580877721	CMakeFiles/bootloader-complete	139317203cb1fa15
+636	804	7858719580877721	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+636	804	7858719580877721	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+636	804	7858719580877721	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+743	954	7858719580351487	esp-idf/main/libmain.a	daf4f74c5db3442f
+954	15786	7858719729938146	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+954	15786	7858719729938146	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+15786	17095	7858719730808031	grua_poste_mecanica.elf	2fa9a5f92ba3863
+17095	17795	7858719750619399	.bin_timestamp	5d631a1114e6c72c
+17095	17795	7858719750619399	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+17803	18022	7858719751021401	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+17803	18022	7858719751021401	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+203	332	7858755044004551	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+203	332	7858755044004551	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+193	416	7858755043898375	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+193	416	7858755043898375	bootloader/bootloader.elf	790ccacce16e6920
+193	416	7858755043898375	bootloader/bootloader.bin	790ccacce16e6920
+193	416	7858755043898375	bootloader/bootloader.map	790ccacce16e6920
+193	416	7858755043898375	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+193	416	7858755043898375	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+193	416	7858755043898375	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+193	416	7858755043898375	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+417	471	7858755046114288	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+417	471	7858755046114288	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+471	571	7858755047572520	CMakeFiles/bootloader-complete	139317203cb1fa15
+471	571	7858755047572520	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+471	571	7858755047572520	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+471	571	7858755047572520	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+122	261	7858755233519140	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+122	261	7858755233519140	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+113	337	7858755233439080	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+113	337	7858755233439080	bootloader/bootloader.elf	790ccacce16e6920
+113	337	7858755233439080	bootloader/bootloader.bin	790ccacce16e6920
+113	337	7858755233439080	bootloader/bootloader.map	790ccacce16e6920
+113	337	7858755233439080	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+113	337	7858755233439080	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+113	337	7858755233439080	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+113	337	7858755233439080	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+337	385	7858755235674718	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+337	385	7858755235674718	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+385	496	7858755237173436	CMakeFiles/bootloader-complete	139317203cb1fa15
+385	496	7858755237173436	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+385	496	7858755237173436	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+385	496	7858755237173436	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+200	474	7858764055671433	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+200	474	7858764055671433	bootloader/bootloader.elf	790ccacce16e6920
+200	474	7858764055671433	bootloader/bootloader.bin	790ccacce16e6920
+200	474	7858764055671433	bootloader/bootloader.map	790ccacce16e6920
+200	474	7858764055671433	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+200	474	7858764055671433	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+200	474	7858764055671433	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+200	474	7858764055671433	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+475	559	7858764058427453	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+475	559	7858764058427453	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+191	579	7858764055590043	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+559	693	7858764060508091	CMakeFiles/bootloader-complete	139317203cb1fa15
+559	693	7858764060508091	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+559	693	7858764060508091	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+559	693	7858764060508091	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+579	753	7858764059462656	esp-idf/main/libmain.a	daf4f74c5db3442f
+753	9750	7858764150791774	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+753	9750	7858764150791774	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+9751	10648	7858764151177693	grua_poste_mecanica.elf	2fa9a5f92ba3863
+10648	11097	7858764164487169	.bin_timestamp	5d631a1114e6c72c
+10648	11097	7858764164487169	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+11097	11233	7858764164637575	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+11097	11233	7858764164637575	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+188	488	7858771610671889	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+188	488	7858771610671889	bootloader/bootloader.elf	790ccacce16e6920
+188	488	7858771610671889	bootloader/bootloader.bin	790ccacce16e6920
+188	488	7858771610671889	bootloader/bootloader.map	790ccacce16e6920
+188	488	7858771610671889	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+188	488	7858771610671889	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+188	488	7858771610671889	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+188	488	7858771610671889	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+488	540	7858771613669723	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+488	540	7858771613669723	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+540	639	7858771615114264	CMakeFiles/bootloader-complete	139317203cb1fa15
+540	639	7858771615114264	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+540	639	7858771615114264	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+540	639	7858771615114264	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+144	441	7858772446335368	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+144	441	7858772446335368	bootloader/bootloader.elf	790ccacce16e6920
+144	441	7858772446335368	bootloader/bootloader.bin	790ccacce16e6920
+144	441	7858772446335368	bootloader/bootloader.map	790ccacce16e6920
+144	441	7858772446335368	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+144	441	7858772446335368	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+144	441	7858772446335368	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+144	441	7858772446335368	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+442	511	7858772449300952	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+442	511	7858772449300952	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+134	615	7858772446231764	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+511	644	7858772451211254	CMakeFiles/bootloader-complete	139317203cb1fa15
+511	644	7858772451211254	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+511	644	7858772451211254	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+511	644	7858772451211254	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+615	1055	7858772451044642	esp-idf/main/libmain.a	daf4f74c5db3442f
+1055	14460	7858772589125986	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+1055	14460	7858772589125986	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+14460	16116	7858772589497865	grua_poste_mecanica.elf	2fa9a5f92ba3863
+16116	16696	7858772611742205	.bin_timestamp	5d631a1114e6c72c
+16116	16696	7858772611742205	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+16696	16909	7858772611772050	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+16696	16909	7858772611772050	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+156	299	7858772945254010	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+156	299	7858772945254010	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+146	381	7858772945071032	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+146	381	7858772945071032	bootloader/bootloader.elf	790ccacce16e6920
+146	381	7858772945071032	bootloader/bootloader.bin	790ccacce16e6920
+146	381	7858772945071032	bootloader/bootloader.map	790ccacce16e6920
+146	381	7858772945071032	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+146	381	7858772945071032	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+146	381	7858772945071032	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+146	381	7858772945071032	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+381	441	7858772947511569	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+381	441	7858772947511569	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+442	554	7858772949176502	CMakeFiles/bootloader-complete	139317203cb1fa15
+442	554	7858772949176502	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+442	554	7858772949176502	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+442	554	7858772949176502	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+159	302	7858774295257365	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+159	302	7858774295257365	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+145	387	7858774295062146	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+145	387	7858774295062146	bootloader/bootloader.elf	790ccacce16e6920
+145	387	7858774295062146	bootloader/bootloader.bin	790ccacce16e6920
+145	387	7858774295062146	bootloader/bootloader.map	790ccacce16e6920
+145	387	7858774295062146	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+145	387	7858774295062146	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+145	387	7858774295062146	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+145	387	7858774295062146	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+388	445	7858774297540283	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+388	445	7858774297540283	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+445	562	7858774299160461	CMakeFiles/bootloader-complete	139317203cb1fa15
+445	562	7858774299160461	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+445	562	7858774299160461	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+445	562	7858774299160461	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+160	307	7858774479244305	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+160	307	7858774479244305	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+145	397	7858774479098365	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+145	397	7858774479098365	bootloader/bootloader.elf	790ccacce16e6920
+145	397	7858774479098365	bootloader/bootloader.bin	790ccacce16e6920
+145	397	7858774479098365	bootloader/bootloader.map	790ccacce16e6920
+145	397	7858774479098365	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+145	397	7858774479098365	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+145	397	7858774479098365	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+145	397	7858774479098365	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+397	468	7858774481624613	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+397	468	7858774481624613	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+468	581	7858774483372573	CMakeFiles/bootloader-complete	139317203cb1fa15
+468	581	7858774483372573	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+468	581	7858774483372573	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+468	581	7858774483372573	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+151	299	7858775313885846	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+151	299	7858775313885846	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+137	379	7858775313749223	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+137	379	7858775313749223	bootloader/bootloader.elf	790ccacce16e6920
+137	379	7858775313749223	bootloader/bootloader.bin	790ccacce16e6920
+137	379	7858775313749223	bootloader/bootloader.map	790ccacce16e6920
+137	379	7858775313749223	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+137	379	7858775313749223	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+137	379	7858775313749223	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+137	379	7858775313749223	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+379	503	7858775316098475	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+379	503	7858775316098475	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+503	626	7858775318486994	CMakeFiles/bootloader-complete	139317203cb1fa15
+503	626	7858775318486994	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+503	626	7858775318486994	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+503	626	7858775318486994	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+144	282	7858775686069807	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+144	282	7858775686069807	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+135	369	7858775685916761	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+135	369	7858775685916761	bootloader/bootloader.elf	790ccacce16e6920
+135	369	7858775685916761	bootloader/bootloader.bin	790ccacce16e6920
+135	369	7858775685916761	bootloader/bootloader.map	790ccacce16e6920
+135	369	7858775685916761	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+135	369	7858775685916761	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+135	369	7858775685916761	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+135	369	7858775685916761	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+369	427	7858775688315871	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+369	427	7858775688315871	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+427	534	7858775689886041	CMakeFiles/bootloader-complete	139317203cb1fa15
+427	534	7858775689886041	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+427	534	7858775689886041	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+427	534	7858775689886041	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+373	741	7858830194181177	esp-idf/motor_control/CMakeFiles/__idf_motor_control.dir/motor_control.c.obj	8fc79054968b79c3
+406	865	7858830194514188	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+406	865	7858830194514188	bootloader/bootloader.elf	790ccacce16e6920
+406	865	7858830194514188	bootloader/bootloader.bin	790ccacce16e6920
+406	865	7858830194514188	bootloader/bootloader.map	790ccacce16e6920
+406	865	7858830194514188	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+406	865	7858830194514188	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+406	865	7858830194514188	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+406	865	7858830194514188	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+393	944	7858830194392880	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+866	952	7858830199085685	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+866	952	7858830199085685	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+745	1066	7858830197893739	esp-idf/motor_control/libmotor_control.a	efa7e4ffa3d821bc
+952	1131	7858830201637421	CMakeFiles/bootloader-complete	139317203cb1fa15
+952	1131	7858830201637421	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+952	1131	7858830201637421	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+952	1131	7858830201637421	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+1066	1256	7858830201108248	esp-idf/main/libmain.a	daf4f74c5db3442f
+1257	16766	7858830357617352	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+1257	16766	7858830357617352	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+16766	18136	7858830358092738	grua_poste_mecanica.elf	2fa9a5f92ba3863
+18137	18677	7858830377119831	.bin_timestamp	5d631a1114e6c72c
+18137	18677	7858830377119831	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+18678	18844	7858830377234306	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+18678	18844	7858830377234306	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+235	594	7858837630087276	esp-idf/motor_control/CMakeFiles/__idf_motor_control.dir/motor_control.c.obj	8fc79054968b79c3
+265	675	7858837630372406	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+265	675	7858837630372406	bootloader/bootloader.elf	790ccacce16e6920
+265	675	7858837630372406	bootloader/bootloader.bin	790ccacce16e6920
+265	675	7858837630372406	bootloader/bootloader.map	790ccacce16e6920
+265	675	7858837630372406	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+265	675	7858837630372406	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+265	675	7858837630372406	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+265	675	7858837630372406	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+253	718	7858837630257601	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+675	762	7858837634490892	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+675	762	7858837634490892	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+596	837	7858837633690944	esp-idf/motor_control/libmotor_control.a	efa7e4ffa3d821bc
+762	935	7858837636972427	CMakeFiles/bootloader-complete	139317203cb1fa15
+762	935	7858837636972427	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+762	935	7858837636972427	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+762	935	7858837636972427	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+837	1036	7858837636090651	esp-idf/main/libmain.a	daf4f74c5db3442f
+1037	14565	7858837772865450	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+1037	14565	7858837772865450	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+14566	15842	7858837773360674	grua_poste_mecanica.elf	2fa9a5f92ba3863
+15843	16504	7858837792637807	.bin_timestamp	5d631a1114e6c72c
+15843	16504	7858837792637807	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+16504	16694	7858837792759276	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+16504	16694	7858837792759276	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+226	647	7858848264873636	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+226	647	7858848264873636	bootloader/bootloader.elf	790ccacce16e6920
+226	647	7858848264873636	bootloader/bootloader.bin	790ccacce16e6920
+226	647	7858848264873636	bootloader/bootloader.map	790ccacce16e6920
+226	647	7858848264873636	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+226	647	7858848264873636	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+226	647	7858848264873636	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+226	647	7858848264873636	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+648	733	7858848269131816	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+648	733	7858848269131816	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+209	758	7858848264741040	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+733	895	7858848271506538	CMakeFiles/bootloader-complete	139317203cb1fa15
+733	895	7858848271506538	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+733	895	7858848271506538	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+733	895	7858848271506538	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+759	995	7858848270228891	esp-idf/main/libmain.a	daf4f74c5db3442f
+995	16883	7858848430979217	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+995	16883	7858848430979217	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+16884	18209	7858848431489173	grua_poste_mecanica.elf	2fa9a5f92ba3863
+18209	18784	7858848450426571	.bin_timestamp	5d631a1114e6c72c
+18209	18784	7858848450426571	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+18784	18963	7858848450461432	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+18784	18963	7858848450461432	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+350	842	7858848684924860	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+350	842	7858848684924860	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+320	1266	7858848684588517	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+320	1266	7858848684588517	bootloader/bootloader.elf	790ccacce16e6920
+320	1266	7858848684588517	bootloader/bootloader.bin	790ccacce16e6920
+320	1266	7858848684588517	bootloader/bootloader.map	790ccacce16e6920
+320	1266	7858848684588517	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+320	1266	7858848684588517	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+320	1266	7858848684588517	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+320	1266	7858848684588517	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+1267	1358	7858848694062123	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+1267	1358	7858848694062123	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+1359	1549	7858848696776347	CMakeFiles/bootloader-complete	139317203cb1fa15
+1359	1549	7858848696776347	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+1359	1549	7858848696776347	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+1359	1549	7858848696776347	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+205	392	7858848973882516	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+205	392	7858848973882516	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+186	548	7858848973697871	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+186	548	7858848973697871	bootloader/bootloader.elf	790ccacce16e6920
+186	548	7858848973697871	bootloader/bootloader.bin	790ccacce16e6920
+186	548	7858848973697871	bootloader/bootloader.map	790ccacce16e6920
+186	548	7858848973697871	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+186	548	7858848973697871	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+186	548	7858848973697871	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+186	548	7858848973697871	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+548	615	7858848977298203	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+548	615	7858848977298203	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+615	775	7858848979498877	CMakeFiles/bootloader-complete	139317203cb1fa15
+615	775	7858848979498877	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+615	775	7858848979498877	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+615	775	7858848979498877	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+266	651	7858849850250212	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+266	651	7858849850250212	bootloader/bootloader.elf	790ccacce16e6920
+266	651	7858849850250212	bootloader/bootloader.bin	790ccacce16e6920
+266	651	7858849850250212	bootloader/bootloader.map	790ccacce16e6920
+266	651	7858849850250212	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+266	651	7858849850250212	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+266	651	7858849850250212	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+266	651	7858849850250212	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+651	743	7858849854035808	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+651	743	7858849854035808	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+243	758	7858849850009439	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+743	909	7858849856533485	CMakeFiles/bootloader-complete	139317203cb1fa15
+743	909	7858849856533485	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+743	909	7858849856533485	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+743	909	7858849856533485	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+758	974	7858849855157697	esp-idf/main/libmain.a	daf4f74c5db3442f
+974	16214	7858850009210467	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+974	16214	7858850009210467	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+16215	17475	7858850009659515	grua_poste_mecanica.elf	2fa9a5f92ba3863
+17476	18009	7858850027548763	.bin_timestamp	5d631a1114e6c72c
+17476	18009	7858850027548763	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+18010	18216	7858850027681358	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+18010	18216	7858850027681358	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+230	422	7858850324171471	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+230	422	7858850324171471	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+210	570	7858850323962780	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+210	570	7858850323962780	bootloader/bootloader.elf	790ccacce16e6920
+210	570	7858850323962780	bootloader/bootloader.bin	790ccacce16e6920
+210	570	7858850323962780	bootloader/bootloader.map	790ccacce16e6920
+210	570	7858850323962780	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+210	570	7858850323962780	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+210	570	7858850323962780	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+210	570	7858850323962780	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+570	639	7858850327489547	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+570	639	7858850327489547	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+639	805	7858850329795329	CMakeFiles/bootloader-complete	139317203cb1fa15
+639	805	7858850329795329	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+639	805	7858850329795329	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+639	805	7858850329795329	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+216	634	7858851230508702	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+216	634	7858851230508702	bootloader/bootloader.elf	790ccacce16e6920
+216	634	7858851230508702	bootloader/bootloader.bin	790ccacce16e6920
+216	634	7858851230508702	bootloader/bootloader.map	790ccacce16e6920
+216	634	7858851230508702	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+216	634	7858851230508702	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+216	634	7858851230508702	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+216	634	7858851230508702	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+634	710	7858851234715619	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+634	710	7858851234715619	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+199	725	7858851230372843	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+710	868	7858851236938306	CMakeFiles/bootloader-complete	139317203cb1fa15
+710	868	7858851236938306	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+710	868	7858851236938306	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+710	868	7858851236938306	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+725	933	7858851235624662	esp-idf/main/libmain.a	daf4f74c5db3442f
+934	15348	7858851381278651	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+934	15348	7858851381278651	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+15348	16690	7858851381815969	grua_poste_mecanica.elf	2fa9a5f92ba3863
+16691	17209	7858851400371682	.bin_timestamp	5d631a1114e6c72c
+16691	17209	7858851400371682	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+17209	17371	7858851400458533	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+17209	17371	7858851400458533	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+238	429	7858853001879716	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+238	429	7858853001879716	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+217	565	7858853001665379	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+217	565	7858853001665379	bootloader/bootloader.elf	790ccacce16e6920
+217	565	7858853001665379	bootloader/bootloader.bin	790ccacce16e6920
+217	565	7858853001665379	bootloader/bootloader.map	790ccacce16e6920
+217	565	7858853001665379	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+217	565	7858853001665379	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+217	565	7858853001665379	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+217	565	7858853001665379	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+566	639	7858853005165420	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+566	639	7858853005165420	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+639	790	7858853007230384	CMakeFiles/bootloader-complete	139317203cb1fa15
+639	790	7858853007230384	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+639	790	7858853007230384	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+639	790	7858853007230384	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+256	680	7858855875482778	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+256	680	7858855875482778	bootloader/bootloader.elf	790ccacce16e6920
+256	680	7858855875482778	bootloader/bootloader.bin	790ccacce16e6920
+256	680	7858855875482778	bootloader/bootloader.map	790ccacce16e6920
+256	680	7858855875482778	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+256	680	7858855875482778	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+256	680	7858855875482778	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+256	680	7858855875482778	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+680	770	7858855879762299	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+680	770	7858855879762299	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+242	793	7858855875359377	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+770	940	7858855882189964	CMakeFiles/bootloader-complete	139317203cb1fa15
+770	940	7858855882189964	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+770	940	7858855882189964	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+770	940	7858855882189964	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+793	1022	7858855880875152	esp-idf/main/libmain.a	daf4f74c5db3442f
+1022	23759	7858856109888231	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+1022	23759	7858856109888231	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+23759	25345	7858856110505525	grua_poste_mecanica.elf	2fa9a5f92ba3863
+25346	25921	7858856132027579	.bin_timestamp	5d631a1114e6c72c
+25346	25921	7858856132027579	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+25922	26087	7858856132130003	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+25922	26087	7858856132130003	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+168	503	7858859532547243	esp-idf/motor_control/CMakeFiles/__idf_motor_control.dir/motor_control.c.obj	8fc79054968b79c3
+199	549	7858859532880010	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+199	549	7858859532880010	bootloader/bootloader.elf	790ccacce16e6920
+199	549	7858859532880010	bootloader/bootloader.bin	790ccacce16e6920
+199	549	7858859532880010	bootloader/bootloader.map	790ccacce16e6920
+199	549	7858859532880010	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+199	549	7858859532880010	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+199	549	7858859532880010	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+199	549	7858859532880010	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+177	594	7858859532661748	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+550	621	7858859536384447	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+550	621	7858859536384447	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+505	739	7858859535940817	esp-idf/motor_control/libmotor_control.a	efa7e4ffa3d821bc
+621	751	7858859538255214	CMakeFiles/bootloader-complete	139317203cb1fa15
+621	751	7858859538255214	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+621	751	7858859538255214	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+621	751	7858859538255214	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+739	871	7858859538255214	esp-idf/main/libmain.a	daf4f74c5db3442f
+871	10134	7858859631891581	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+871	10134	7858859631891581	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+10134	11017	7858859632240640	grua_poste_mecanica.elf	2fa9a5f92ba3863
+11017	11488	7858859645685445	.bin_timestamp	5d631a1114e6c72c
+11017	11488	7858859645685445	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+11488	11619	7858859645743412	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+11488	11619	7858859645743412	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+282	676	7858863633660302	bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+282	676	7858863633660302	bootloader/bootloader.elf	790ccacce16e6920
+282	676	7858863633660302	bootloader/bootloader.bin	790ccacce16e6920
+282	676	7858863633660302	bootloader/bootloader.map	790ccacce16e6920
+282	676	7858863633660302	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	790ccacce16e6920
+282	676	7858863633660302	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.elf	790ccacce16e6920
+282	676	7858863633660302	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.bin	790ccacce16e6920
+282	676	7858863633660302	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader/bootloader.map	790ccacce16e6920
+677	755	7858863637613872	bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+677	755	7858863637613872	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	d0ad4e985b07d237
+756	998	7858863640722983	CMakeFiles/bootloader-complete	139317203cb1fa15
+756	998	7858863640722983	bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+756	998	7858863640722983	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/CMakeFiles/bootloader-complete	139317203cb1fa15
+756	998	7858863640722983	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	139317203cb1fa15
+258	1628	7858863633408988	esp-idf/motor_control/CMakeFiles/__idf_motor_control.dir/motor_control.c.obj	8fc79054968b79c3
+271	1652	7858863633557420	esp-idf/main/CMakeFiles/__idf_main.dir/blink_example_main.c.obj	b4cf287a56c2fb48
+1630	2156	7858863647141465	esp-idf/motor_control/libmotor_control.a	efa7e4ffa3d821bc
+2156	2373	7858863652393193	esp-idf/main/libmain.a	daf4f74c5db3442f
+2374	34122	7858863951179557	esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+2374	34122	7858863951179557	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esp_system/ld/sections.ld	972e591b861a9c3b
+34129	51995	7858863954995511	grua_poste_mecanica.elf	2fa9a5f92ba3863
+52005	110544	7858864702408202	.bin_timestamp	5d631a1114e6c72c
+52005	110544	7858864702408202	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/.bin_timestamp	5d631a1114e6c72c
+110545	112707	7858864702964968	esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
+110545	112707	7858864702964968	D:/5to_semsetre/Mecanica de solidos/grua_poste_mecanica/build/esp-idf/esptool_py/CMakeFiles/app_check_size	3a240861f41c3fc3
